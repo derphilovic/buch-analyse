@@ -3791,8 +3791,8 @@
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3961857857"
           }
         ],
         "publisher": "",
@@ -4267,17 +4267,17 @@
         "authors": [
           "Brezina, Thomas "
         ],
-        "publishedDate": "",
+        "publishedDate": "1997",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3505105368"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 125,
         "categories": [
           ""
         ],
@@ -7811,8 +7811,8 @@
         "description": "Clementine is having not so good of a week. On Monday she’s sent to the principal’s office for cutting off Margaret’s hair. Tuesday, Margaret’s mother is mad at her. Wednesday, she’s sent to the principal…again. Thursday, Margaret stops speaking to her. Friday starts with yucky eggs and gets worse. And by Saturday, even her mother is mad at her. Okay, fine. Clementine is having a DISASTROUS week.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "078683885X"
           }
         ],
         "publisher": "Hyperion",
@@ -8111,8 +8111,8 @@
         "description": "Wie der kleine Tiger fast den kleinen Bären vergessen hätte.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3407799365"
           }
         ],
         "publisher": "",
@@ -10838,18 +10838,18 @@
           "Boehme, Julia u.a."
         ],
         "publishedDate": "2016",
-        "description": "",
+        "description": "Im Erdmännchenbau herrscht helle Aufregung. Eine Elefantenherde hat nämlich nicht nur Omamas Gemüsebeet zertrampelt, sondern auch noch etwas verloren. Etwas Riesengroßes: Ein Elefantenbaby! Für Tafiti und Pinsel ist klar, dass das Baby so schnell wie möglich zu seiner Herde zurückmuss. Aber das stellt die beiden Freunde vor eine wahrhaft schwere Herausforderung.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783732005277"
           }
         ],
-        "publisher": "",
+        "publisher": "Loewe Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 79,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "E",
@@ -17168,11 +17168,11 @@
           "Verne, Jules u.a."
         ],
         "publishedDate": "2018-05-08",
-        "description": "",
+        "description": "Der Roman „20.000 Meilen unter dem Meer“ von Jules Verne ist eine abenteuerliche Reise in die Tiefen der Weltmeere – voller Geheimnisse, Gefahren und faszinierender Entdeckungen. Veröffentlicht im späten 19. Jahrhundert, erzählt das Buch die Geschichte von drei Männern, die an Bord eines hochmodernen U-Boots, der Nautilus, unfreiwillig zu Mitreisenden des geheimnisvollen Kapitän Nemo werden. Die Reise führt sie durch alle Ozeane, vorbei an versunkenen Schätzen, unbekannten Lebewesen und verborgenen Naturwundern. Auch heute noch begeistert das Buch durch seine Mischung aus Spannung, Fantasie und Wissen. Die Vorstellung, mit einem U-Boot durch eine unbekannte Welt zu reisen, fasziniert Leserinnen und Leser aller Altersgruppen. Gleichzeitig stellt Verne mit der Figur des Nemo Fragen nach Macht, Verantwortung und dem Verhältnis des Menschen zur Natur – Fragen, die nichts an Aktualität verloren haben. Hier als gebundene Neuausgabe in gut lesbarer Schriftgröße. Mit Lesebändchen. Jules Verne. 20.000 Meilen unter dem Meer. Erstdruck des französischen Originals: Jules Verne: Vingt Mille Lieues sous les mers, Pierre-Jules Hetzel, Paris 1870. Durchgesehener Neusatz, der Text dieser Ausgabe folgt der anonymen Übersetzung der ersten deutschen Buchausgabe: Zwanzigtausend Meilen unter'm Meer, Hartleben Verlag, Wien und Leipzig, 1874. Vollständige Neuausgabe, Göttingen 2025. LIWI Literatur- und Wissenschaftsverlag",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783753800158"
           }
         ],
         "publisher": " eClassica",
@@ -17347,7 +17347,7 @@
         "authors": [
           "Nordqvist, Sven"
         ],
-        "publishedDate": "",
+        "publishedDate": "1999",
         "description": "",
         "industryIdentifiers": [
           {
@@ -17357,7 +17357,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 28,
         "categories": [
           ""
         ],
@@ -20111,8 +20111,8 @@
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "347336066X"
           }
         ],
         "publisher": "",
@@ -21008,7 +21008,7 @@
           "Schubert, Ulli"
         ],
         "publishedDate": "2009",
-        "description": "",
+        "description": "Ein halbes Dutzend kurze, inhaltlich einfache Geschichten rund um den Dauerbrenner Fussball. Für Jungen und Mädchen ab 2. Klasse. Ab 8.",
         "industryIdentifiers": [
           {
             "type": "ISBN",
@@ -22121,13 +22121,13 @@
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3785572972"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 58,
         "categories": [
           ""
         ],
@@ -22511,8 +22511,8 @@
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3401056786"
           }
         ],
         "publisher": "",
@@ -23141,13 +23141,13 @@
         "description": "Hexe Lilli wird von den Dorfbewohnern im Dschungel für die Krokodilkönigin gehalten und auf eine sehr abenteuerliche Schatzsuche geschickt ... Ab 8.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3401058207"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": 0,
+        "pageCount": 137,
         "categories": [
           ""
         ],
@@ -23591,13 +23591,13 @@
         "description": "Hexe Lilli wird von den Dorfbewohnern im Dschungel für die Krokodilkönigin gehalten und auf eine sehr abenteuerliche Schatzsuche geschickt ... Ab 8.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3401058207"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": 0,
+        "pageCount": 137,
         "categories": [
           ""
         ],
@@ -24067,17 +24067,17 @@
         "authors": [
           "Knister"
         ],
-        "publishedDate": "",
+        "publishedDate": "2005",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3401087908"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 44,
         "categories": [
           ""
         ],
@@ -24761,13 +24761,13 @@
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3358001024"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 237,
         "categories": [
           ""
         ],
@@ -27581,8 +27581,8 @@
         "description": "The Gruffalo's Child goes out to find the Big Bad Mouse she has heard so much about.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "1509845321"
           }
         ],
         "publisher": "Dial",
@@ -27941,13 +27941,13 @@
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "8444102806"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 32,
         "categories": [
           ""
         ],
@@ -29707,19 +29707,19 @@
         "authors": [
           "Wiese, Petra"
         ],
-        "publishedDate": "",
+        "publishedDate": "2008",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3440108449"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 126,
         "categories": [
-          ""
+          "Children's stories"
         ],
         "shelf": "Buc",
         "shelfNumber": "T",
@@ -30127,17 +30127,17 @@
         "authors": [
           "Clover, Peter"
         ],
-        "publishedDate": "",
+        "publishedDate": "2011",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3473547190"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 82,
         "categories": [
           ""
         ],
@@ -30217,19 +30217,19 @@
         "authors": [
           "Walko"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2016-11-17",
+        "description": "Eigentlich wollten die beiden Freunde Hase und Holunderbär nur eine gemütliche Floßfahrt unternehmen, als sie Rauchsignale hinter dem Hügel entdecken. \"Spuk in der Mine\" ist da am Himmel zu lesen! Damit kann nur die alte Goldmine gemeint sein, die im Löcherberg liegt. Braucht da vielleicht jemand Hilfe? Sofort machen sich die beiden auf den Weg dorthin. Gespenster gibt es nicht, da ist sich der kleine Hase sicher. Doch aus der alten Mine dringen tatsächlich unheimliche Geräusche ... Dem Holunderbären wird mulmig, aber gemeinsam mit seinem Freund wagt er sich in jedes Abenteuer! Und was die beiden schließlich entdecken, ist ein Gespenst der ganz besonderen Art ...",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783845820583"
           }
         ],
-        "publisher": "",
+        "publisher": "arsEdition",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 59,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "T",
@@ -30397,7 +30397,7 @@
         "authors": [
           "Campbell, Joanna"
         ],
-        "publishedDate": "",
+        "publishedDate": "2005",
         "description": "",
         "industryIdentifiers": [
           {
@@ -30407,7 +30407,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 154,
         "categories": [
           ""
         ],
@@ -30457,17 +30457,17 @@
         "authors": [
           "Berger, Margot"
         ],
-        "publishedDate": "",
+        "publishedDate": "2006",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3401089544"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 48,
         "categories": [
           ""
         ],
@@ -30517,17 +30517,17 @@
         "authors": [
           "Zoschke, Barbara"
         ],
-        "publishedDate": "",
+        "publishedDate": "2012",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "340145434X"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 169,
         "categories": [
           ""
         ],
@@ -30577,17 +30577,17 @@
         "authors": [
           "Cesco de, Federica"
         ],
-        "publishedDate": "",
+        "publishedDate": "1997",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3401046713"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 141,
         "categories": [
           ""
         ],
@@ -31088,14 +31088,14 @@
           "Reichardt, Hans"
         ],
         "publishedDate": "1998",
-        "description": "",
+        "description": "Wissenschaftliche Überwachung Professor Dr. Ulrich Lehmann Universität Hamburg",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3788604093"
           }
         ],
-        "publisher": "",
+        "publisher": "TESSLOFF Verlag",
         "publishingLocation": "",
         "pageCount": 48,
         "categories": [
@@ -31297,7 +31297,7 @@
         "authors": [
           "Highland, H.-J."
         ],
-        "publishedDate": "",
+        "publishedDate": "1990",
         "description": "",
         "industryIdentifiers": [
           {
@@ -31307,7 +31307,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 48,
         "categories": [
           ""
         ],
@@ -31627,8 +31627,8 @@
         "authors": [
           "Oppermann, Joachim"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2010",
+        "description": "Millionen von Jahren ist es her, dass Dinosaurier die Erde bevölkerten, doch die Riesen der Urzeit üben eine ungebrochene Faszination auf uns Menschen aus. Joachim Oppermann, Mitarbeiter am Museum für Naturkunde in Berlin, erzählt von wehrhaften Panzerdinosauriern, riesigen Pflanzenfressern und gefährlichen Raubdinosauriern. Weitere Themen im Buch sind: Allosaurus, Brachiosaurus, Carnosaurier, Dinosauriergruppen, Dickkopfdinosaurier, Ichthyosaurier, Merkmal der Dinosaurier, Urvogel, Warmblüter.",
         "industryIdentifiers": [
           {
             "type": "ISBN",
@@ -31637,7 +31637,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 50,
         "categories": [
           ""
         ],
@@ -32377,19 +32377,19 @@
         "authors": [
           "Reichardt, Hans"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "1979",
+        "description": "Ein Blick in die Vergangenheit: die Eiszeiten im Verlauf der Erdgeschichte, die Erforschungs(methoden) und -Theorien, die Spuren (Gletscher, Moränen, Urstromtäler), die Tier- und Pflanzenwelt sowie die Anpassung der Menschen an die Bedingungen der Eiszeit.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3788604050"
           }
         ],
-        "publisher": "",
+        "publisher": "TESSLOFF Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 56,
         "categories": [
-          ""
+          "Glacial epoch"
         ],
         "shelf": "Buc",
         "shelfNumber": "W",
@@ -32527,19 +32527,19 @@
         "authors": [
           "Tarnowski, Wolfgang"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "1990",
+        "description": "Wissenswertes zum Thema, dargestellt in Bild und Wort.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3788606304"
           }
         ],
-        "publisher": "",
+        "publisher": "TESSLOFF Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 52,
         "categories": [
-          ""
+          "Children's literature, German"
         ],
         "shelf": "Buc",
         "shelfNumber": "W",
@@ -32587,17 +32587,17 @@
         "authors": [
           "Reichardt, Hans"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "1978",
+        "description": "Behandeling van de geschiedenis en de ontwikkeling en techniek van de auto, terwijl tevens aandacht wordt besteed aan de auto van de toekomst. Voor kinderen vanaf de hoogste klassen van het basisonderwijs.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "9024315735"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 48,
         "categories": [
           ""
         ],
@@ -32827,7 +32827,7 @@
         "authors": [
           "Rood, Ronald"
         ],
-        "publishedDate": "",
+        "publishedDate": "1964",
         "description": "",
         "industryIdentifiers": [
           {
@@ -32837,7 +32837,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 48,
         "categories": [
           ""
         ],
@@ -32857,17 +32857,17 @@
         "authors": [
           "Unfred, David"
         ],
-        "publishedDate": "",
+        "publishedDate": "1991",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3893973214"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 46,
         "categories": [
           ""
         ],
@@ -32917,17 +32917,17 @@
         "authors": [
           "Pautner, Norbert"
         ],
-        "publishedDate": "",
+        "publishedDate": "2015-01-01",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3811233556"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 59,
         "categories": [
           ""
         ],
@@ -32947,17 +32947,17 @@
         "authors": [
           "Unbekannt"
         ],
-        "publishedDate": "",
+        "publishedDate": "2017-02",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3741521558"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 64,
         "categories": [
           ""
         ],
@@ -33547,17 +33547,17 @@
         "authors": [
           "Kock, Hauke"
         ],
-        "publishedDate": "",
+        "publishedDate": "1998",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3551086362"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 24,
         "categories": [
           ""
         ],
@@ -33817,17 +33817,17 @@
         "authors": [
           "Omphalius, Ruth"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2012",
+        "description": "Spannend und informativ werden viele Aspekte des Wasserplaneten Erde behandelt: Entstehung, Evolution des Lebens, Meeresströmungen, Bedeutung für das Klima, Rolle des Menschen (z.B. Seefahrer, Ausbeuter, Transport von Waren), Gefährdung und Handlungsmöglichkeiten.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "340106147X"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 220,
         "categories": [
           ""
         ],
@@ -34357,19 +34357,19 @@
         "authors": [
           "Bishop, Sylvia"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2018-08-22",
+        "description": "Ein warmherziges Familienabenteuer in der magischen Welt der Bücher Property ist ein ganz besonderes Mädchen: Sie lebt in einem Buchladen. Als Kind wurde sie dort bei den Fundsachen entdeckt, und so wächst sie mitten unter Büchern bei Ladenbesitzerin Netty und deren Sohn Michael auf. Eines Tages gewinnt die Familie den tollsten Buchladen der Welt, Montgomerys Bücherparadies. Doch der Laden birgt ein Geheimnis, und nur Property kann der Sache auf die Spur kommen – denn niemand kennt sich so gut mit Büchern aus wie sie. Mit dem grummeligen Kater Gunther auf der Schulter (und manchmal auf dem Kopf) stürzt sie sich in ein turbulentes Abenteuer ... Phantasievoll, liebenswert, lustig, spannend – ein Buchabenteuer für alle, die am liebsten im Lesesessel versinken oder heimlich unter der Bettdecke schmökern Mit farbigem Vorsatzpapier und zauberhaften Illustrationen von Mila Marquis",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783733650988"
           }
         ],
-        "publisher": "",
+        "publisher": "S. Fischer Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 168,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "B",
@@ -34477,7 +34477,7 @@
         "authors": [
           "Kinney, Jeff"
         ],
-        "publishedDate": "",
+        "publishedDate": "2011",
         "description": "",
         "industryIdentifiers": [
           {
@@ -34541,13 +34541,13 @@
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783551652133"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 242,
         "categories": [
           ""
         ],
@@ -34837,19 +34837,19 @@
         "authors": [
           "Nahrgang, Frauke"
         ],
-        "publishedDate": "",
+        "publishedDate": "2020-03-10",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3401511653"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 152,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "E",
@@ -35167,7 +35167,7 @@
         "authors": [
           "Osborne, Mary"
         ],
-        "publishedDate": "",
+        "publishedDate": "2015",
         "description": "",
         "industryIdentifiers": [
           {
@@ -35177,7 +35177,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 140,
         "categories": [
           ""
         ],
@@ -35197,7 +35197,7 @@
         "authors": [
           "Ferri, Jean-Yves"
         ],
-        "publishedDate": "",
+        "publishedDate": "2017",
         "description": "",
         "industryIdentifiers": [
           {
@@ -35257,17 +35257,17 @@
         "authors": [
           "Finan, Karin"
         ],
-        "publishedDate": "",
+        "publishedDate": "2014-04",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3788620625"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 48,
         "categories": [
           ""
         ],
@@ -35317,19 +35317,19 @@
         "authors": [
           "Stohner, Anu und Friedbert"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2019-09-25",
+        "description": "Besten Freunden ist kein Abenteuer zu groß! Erkki, der kleine Elch, lebt mit vielen anderen Tieren im Wald vom Tausend-Seen-Land. Er ist ein ganz normaler Elch, nur kleiner: Erkki ist genauso klein wie sein bester Freund Lasse, der Hase, und keinen Kiefernzapfen größer. So wird man von den Großen schon mal übersehen, und von den ganz Großen, dem Oberbär und dem Oberelch, sowieso. Bis die fiesen Wölfe kommen und im Wald bestimmen wollen. Da tun Erkki und Lasse sich mutig zusammen – und sorgen für eine echte Überraschung! Ein Tierabenteuer aus dem hohen Norden zum Selbst- oder Vorlesen mit vielen farbigen Bildern von Katja Gehrmann.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783733602635"
           }
         ],
-        "publisher": "",
+        "publisher": "S. Fischer Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 146,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "T",
@@ -35407,7 +35407,7 @@
         "authors": [
           "Wolf, Stefan"
         ],
-        "publishedDate": "",
+        "publishedDate": "2019",
         "description": "",
         "industryIdentifiers": [
           {
@@ -35527,17 +35527,17 @@
         "authors": [
           "Wolf, Stefan"
         ],
-        "publishedDate": "",
+        "publishedDate": "2008",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3570134792"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 535,
         "categories": [
           ""
         ],
@@ -35557,7 +35557,7 @@
         "authors": [
           "Wolf, Stefan"
         ],
-        "publishedDate": "",
+        "publishedDate": "2019",
         "description": "",
         "industryIdentifiers": [
           {
@@ -35677,7 +35677,7 @@
         "authors": [
           "Wolf, Stefan"
         ],
-        "publishedDate": "",
+        "publishedDate": "2019",
         "description": "",
         "industryIdentifiers": [
           {
@@ -35687,7 +35687,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -35707,7 +35707,7 @@
         "authors": [
           "Wolf, Stefan"
         ],
-        "publishedDate": "",
+        "publishedDate": "2019",
         "description": "",
         "industryIdentifiers": [
           {
@@ -35717,7 +35717,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -35737,17 +35737,17 @@
         "authors": [
           "Wolf, Stefan"
         ],
-        "publishedDate": "",
+        "publishedDate": "2008",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3570134792"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 535,
         "categories": [
           ""
         ],
@@ -35857,17 +35857,17 @@
         "authors": [
           "Wolf, Stefan"
         ],
-        "publishedDate": "",
+        "publishedDate": "2000",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3814403916"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 187,
         "categories": [
           ""
         ],
@@ -35887,7 +35887,7 @@
         "authors": [
           "Wolf, Stefan"
         ],
-        "publishedDate": "",
+        "publishedDate": "2003",
         "description": "",
         "industryIdentifiers": [
           {
@@ -35917,7 +35917,7 @@
         "authors": [
           "Hitchcock, Alfred"
         ],
-        "publishedDate": "",
+        "publishedDate": "1980",
         "description": "",
         "industryIdentifiers": [
           {
@@ -35978,11 +35978,11 @@
           "Hitchcock, Alfred"
         ],
         "publishedDate": "2018",
-        "description": "",
+        "description": "Freitagabend, 20.25 Uhr, Steadman-Museum, Los Angeles: Mr Peacock, der freundliche, aber schusselige Museumsdirektor, betritt mit Justus, Peter und Bob das Gebäude. In wenigen Minuten werden die drei Detektive exklusiv den wertvollsten Diamanten der Welt sehen: das berühmte \"Feuer des Mondes\". 20.28 Uhr: Stromausfall? Sabotage? Im Museum gehen die Lichter aus. 20.30 Uhr: Fünf Gangster dringen in das Museum ein. Kurze Zeit später befinden sich Mr Peacock und die drei??? in ihrer Gewalt. Die Verbrecher wollen den Diamanten und sie sind bereit, dafür über Leichen zu gehen.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3865365965"
           }
         ],
         "publisher": "",
@@ -36037,7 +36037,7 @@
         "authors": [
           "Pfeiffer, Boris"
         ],
-        "publishedDate": "",
+        "publishedDate": "2012",
         "description": "",
         "industryIdentifiers": [
           {
@@ -36047,7 +36047,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 186,
         "categories": [
           ""
         ],
@@ -36067,7 +36067,7 @@
         "authors": [
           "Osborne, Mary"
         ],
-        "publishedDate": "",
+        "publishedDate": "2008",
         "description": "",
         "industryIdentifiers": [
           {
@@ -36077,7 +36077,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 121,
         "categories": [
           ""
         ],
@@ -36127,17 +36127,17 @@
         "authors": [
           "Bauer, Insa, Henze, Dagmar"
         ],
-        "publishedDate": "",
+        "publishedDate": "2000",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "340107671X"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 52,
         "categories": [
           ""
         ],
@@ -36217,19 +36217,19 @@
         "authors": [
           "Schwarz, Annelies, Kraushaar, "
         ],
-        "publishedDate": "",
+        "publishedDate": "1997",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3785530757"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 36,
         "categories": [
-          ""
+          "Alphabet"
         ],
         "shelf": "Buc",
         "shelfNumber": "E",
@@ -36307,7 +36307,7 @@
         "authors": [
           "Thilo"
         ],
-        "publishedDate": "",
+        "publishedDate": "2021",
         "description": "",
         "industryIdentifiers": [
           {
@@ -36317,9 +36317,9 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
-          ""
+          "Children's stories"
         ],
         "shelf": "Buc",
         "shelfNumber": "E",
@@ -36367,19 +36367,19 @@
         "authors": [
           "Blanck, Ulf"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2018-10-04",
+        "description": "Justus, Peter und Bob sind beste Freunde und Detektive! Zusammen haben die drei ??? schon viele knifflige Fälle gelöst. Die drei ??? tüfteln an einer geheimen Erfindung – bis sie plötzlich geklaut wird. Justus, Peter und Bob wollen den Täter überführen: mit Zaubertinte! Lesen lernen ist schwer? Nicht mit dieser spannenden Geschichte, die auch Leseanfänger ab Klassenstufe 2 leicht bewältigen können. Illustrationen und ein Leserätsel am Ende jedes Kapitels machen den Band abwechslungsreich, sorgen für Erfolgserlebnisse und erhöhen die Lese-Motivation. So macht der Einstieg ins selbstständige Bücherlesen einfach Spaß.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783440165775"
           }
         ],
-        "publisher": "",
+        "publisher": "Kosmos",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 64,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "O",
@@ -36397,17 +36397,17 @@
         "authors": [
           "Wolf, Stefan"
         ],
-        "publishedDate": "",
+        "publishedDate": "2004",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3570150186"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 182,
         "categories": [
           ""
         ],
@@ -36427,7 +36427,7 @@
         "authors": [
           "Pfeiffer, Boris"
         ],
-        "publishedDate": "",
+        "publishedDate": "2012",
         "description": "",
         "industryIdentifiers": [
           {
@@ -36437,7 +36437,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 128,
         "categories": [
           ""
         ],
@@ -36487,19 +36487,19 @@
         "authors": [
           "Nevis, Ben  "
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2013-02-06",
+        "description": "Plötzlich erklang über ihnen ein lang gezogener Schrei. Den drei ??? fuhr der Schreck in die Glieder. Bob ließ fast das Papier fallen. \"Das kommt von Deck!\" rief Peter. \"Lasst uns lieber abhauen!\" Bei einem alten Schiffswrack finden die drei ??? eine geheimnisvolle Flaschenpost. Sie stammt von einem Schiffbrüchigen, dessen Geist einfach keine Ruhe findet. Ist er wirklich ein Zombie?",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783440136997"
           }
         ],
-        "publisher": "",
+        "publisher": "Kosmos",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 104,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -36547,19 +36547,19 @@
         "authors": [
           "Blanck, Ulf  "
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2015-02-05",
+        "description": "Justus, Peter und Bob sind in einem gigantischen Dschungel-Haus gefangen! Und das nur, weil sie einem entführten Professor helfen wollten. Im Dschungel lauern so einige Gefahren. Können Die drei ??? Kids diesen Fall lösen?",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783440146521"
           }
         ],
-        "publisher": "",
+        "publisher": "Kosmos",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 104,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -36607,19 +36607,19 @@
         "authors": [
           "Erlhoff, Kari  "
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2020-02-13",
+        "description": "Kim, Franzi und Marie sind \"Die drei !!!\". Mutig und clever ermitteln die drei Detektivinnen und sind jedem Fall gewachsen. Ein von Rosen umranktes Bauernhaus – doch irgendetwas stimmt hier nicht! Huschende Schatten in der Nacht, Fußabdrücke im Gras – und dann wird der Nachbarsjunge ohnmächtig im Garten aufgefunden. Was wird er den drei !!! erzählen, wenn er sich von seiner Gehirnerschütterung erholt hat?",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783440502259"
           }
         ],
-        "publisher": "",
+        "publisher": "Kosmos",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 121,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -36787,19 +36787,19 @@
         "authors": [
           "Widmark, Martin"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2014-09-12",
+        "description": "Wer ist der gerissene Dackeldieb? Am Vorabend des Weihnachtsfestes steigt die vornehme Familie Åkerö im Hotel von Valleby ab. Bei sich hat sie ihren wertvollsten Besitz: ein Exemplar einer besonders seltenen chinesischen Dackelart. Der Hoteldirektor verspricht, persönlich auf das Wohlergehen des Tieres zu achten. Doch da geschieht das Undenkbare: Der Hund verschwindet spurlos. Lasse und Maja haben mal wieder einen kniffligen Fall zu lösen ...",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783764190583"
           }
         ],
-        "publisher": "",
+        "publisher": "Ueberreuter Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 78,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -36817,19 +36817,19 @@
         "authors": [
           "Widmark, Martin"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2016-05-19",
+        "description": "Auf die Plätze, fertig, los! Wer als Erster die Ziellinie beim großen Radrennen in Valleby überquert, gewinnt eine Goldmedaille und eine große Summe Geld. Alle Teilnehmer geben sich siegessicher. Doch darf man wirklich alle Mittel einsetzen, um zu gewinnen? Als es zum großen Finale kommt, verhärtet sich der Verdacht, dass geschummelt wurde. Zum Glück sind Lasse und Maja zur Stelle.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783764191108"
           }
         ],
-        "publisher": "",
+        "publisher": "Ueberreuter Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 100,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -37027,17 +37027,17 @@
         "authors": [
           "Finan, Karin"
         ],
-        "publishedDate": "",
+        "publishedDate": "2013-10",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3788620374"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 48,
         "categories": [
           ""
         ],
@@ -37087,7 +37087,7 @@
         "authors": [
           "Neumayer, Gabi"
         ],
-        "publishedDate": "",
+        "publishedDate": "2007",
         "description": "",
         "industryIdentifiers": [
           {
@@ -37097,7 +37097,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -37117,7 +37117,7 @@
         "authors": [
           "Hecker, Joachim"
         ],
-        "publishedDate": "",
+        "publishedDate": "2010",
         "description": "",
         "industryIdentifiers": [
           {
@@ -37127,7 +37127,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 191,
         "categories": [
           ""
         ],
@@ -37267,7 +37267,7 @@
         "authors": [
           "Koenig, Christina, Thilo"
         ],
-        "publishedDate": "",
+        "publishedDate": "2021",
         "description": "",
         "industryIdentifiers": [
           {
@@ -37297,7 +37297,7 @@
         "authors": [
           "Uebe, Ingrid"
         ],
-        "publishedDate": "",
+        "publishedDate": "2001",
         "description": "",
         "industryIdentifiers": [
           {
@@ -37357,7 +37357,7 @@
         "authors": [
           "Frey, Jana, Boehme, Julia"
         ],
-        "publishedDate": "",
+        "publishedDate": "2021",
         "description": "",
         "industryIdentifiers": [
           {
@@ -37447,19 +37447,19 @@
         "authors": [
           "Reider, Katja "
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2024-06-01",
+        "description": "Ein Mal berühmt sein ... wenigstens für 15 Minuten ... das ist Lennis großer Traum! Und dann wird Lenni zufällig Zeuge eines Überfalls und plötzlich zum gefeierten Helden – dabei war es doch gar nicht er, sondern ein umstürzender Turm von Ravioli-Dosen, der den Räuber in die Flucht geschlagen hat! Das Leben als Held gefällt Lenni aber so gut, dass es ihm überhaupt nicht passt, als der Räuber auf einmal auftaucht und sich der Polizei stellen will. Kommt jetzt etwa die ganze Wahrheit ans Licht ...? Mit zahlreichen s/w-Illustrationen von Dominik Rupp",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783733608521"
           }
         ],
-        "publisher": "",
+        "publisher": "S. Fischer Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 134,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "B",
@@ -37507,17 +37507,17 @@
         "authors": [
           "Buchholz, Simone"
         ],
-        "publishedDate": "",
+        "publishedDate": "2018-02-19",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3791500260"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 152,
         "categories": [
           ""
         ],
@@ -37597,19 +37597,19 @@
         "authors": [
           "Kinney, Jeff"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2015-11-03",
+        "description": "\"Back to the roots\" heißt es in Gregs 10. Tagebuch: Greg ist entsetzt, als seine Stadt von einem Tag auf den anderen beschließt, den Strom abzuschalten. Eine Welt ohne Fernsehen und Computerspiele? Stattdessen batteriebetriebene Ghettoblaster, Kassetten mit Bandsalat und ein altmodischer Limonadenstand? So ein Mist!, findet Greg und hat schon bei dem Gedanken daran die Nase voll. Dabei ist das erst der Anfang seiner Probleme ... Ein neues Abenteuer um den berühmtesten Highschool-Schüler der Welt.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783732513703"
           }
         ],
-        "publisher": "",
+        "publisher": "BASTEI LÜBBE",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 228,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "C",
@@ -37627,19 +37627,19 @@
         "authors": [
           "Kinney, Jeff"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2018-10-30",
+        "description": "Es ist Winter, und weil die ganze Stadt eingeschneit ist, hat Greg schulfrei. Eigentlich könnte er jetzt gemütlich im Warmen sitzen und Videospiele spielen. Doch seine Mom schickt ihn raus an die frische Luft und damit hinein ins Chaos. Die Nachbarschaft versinkt im Schnee und hat sich über Nacht in ein riesengroßes Schneeballschlachtfeld verwandelt. Iglus und Eisburgen werden gebaut, Banden gebildet, Vorräte angelegt. Schneebälle zischen nur so durch die Luft. Mittendrin im Getümmel versuchen Greg und sein bester Freund Rupert den Überblick zu behalten, damit es am Ende nicht heißt: Eiskalt erwischt!",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783732561667"
           }
         ],
-        "publisher": "",
+        "publisher": "BASTEI LÜBBE",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 227,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "C",
@@ -37717,19 +37717,19 @@
         "authors": [
           "Kinney, Jeff"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2019-11-05",
+        "description": "Die Heffleys erben überraschend Geld und beschließen kurzerhand, ihr Haus zu renovieren. Aber wie sich herausstellt, ist das Leben auf einer Baustelle alles andere als einfach. Morsche Böden, giftiger Schimmel und fiese Tierchen gehören da noch zu den kleinsten Problemen. Als sich der Staub endlich legt, stehen die Heffleys vor der Frage: Können sie ihr Haus noch retten, oder müssen sie vielleicht sogar die Stadt verlassen? Eins ist klar: Greg und seinem besten Freund Rupert stehen harte Zeiten bevor ...",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783732580972"
           }
         ],
-        "publisher": "",
+        "publisher": "BASTEI LÜBBE",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 228,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "C",
@@ -37747,19 +37747,19 @@
         "authors": [
           "Dietl, Erhard"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2012-05-01",
+        "description": "Was Olchi-Opa in seiner Jugend konnte, können Olchi-Kinder von heute schon lange, Ratten-Schwanz-und-Kröten-Furz! Also satteln sie den Reisedrachen und ab geht die Post. Nicht nach Australien, wie damals bei Olchi-Opa, sondern nur in die Grundschule von Schlamperhofen. Aber was die Olchi-Kinder da mit den Menschen-Kindern erleben - und die Menschen-Kinder mit den Olchi-Kindern -, ist mindestens genauso aufregend wie Olchi-Opas Abenteuer mit den Kängurus...",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783862742097"
           }
         ],
-        "publisher": "",
+        "publisher": "Verlag Friedrich Oetinger GmbH",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 53,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "C",
@@ -37837,17 +37837,17 @@
         "authors": [
           "Moost, Nele"
         ],
-        "publishedDate": "",
+        "publishedDate": "2005",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3833935030"
           }
         ],
-        "publisher": "",
+        "publisher": "Bastei Lübbe",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 81,
         "categories": [
           ""
         ],
@@ -38047,17 +38047,17 @@
         "authors": [
           "Dierks, Hannelore"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "1998",
+        "description": "Simon heeft een spookpop in elkaar geknutseld; plotseling komt de pop tot leven. Vanaf ca. 8 jaar.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "9024367158"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 30,
         "categories": [
           ""
         ],
@@ -38257,17 +38257,17 @@
         "authors": [
           "Fietzek, Petra"
         ],
-        "publishedDate": "",
+        "publishedDate": "2003",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3785547633"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 35,
         "categories": [
           ""
         ],
@@ -38317,19 +38317,19 @@
         "authors": [
           "Gehm, Franziska"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2015-01-14",
+        "description": "Nach dem letzten Cliffhanger in Ashworth Park scheint Abbys Lage aussichtslos: Nicht genug damit, dass sie sich hoffnungslos in Jasper verknallt hat – eine Figur aus einer Serie! – nein, jetzt scheint er auch noch gemeinsame Sache mit Bösewicht DeWitt zu machen. Und der läuft gerade zur Höchstform auf. Nur Abby kann DeWitts hinterhältigen Plan jetzt noch vereiteln. Doch wer zieht wirklich die Fäden in Ashworth Park? Und wird es für Abby und Jasper ein Happy End geben? Das furiose Finale der Mädchenbuch-Trilogie von Sonja Kaiblinger bietet alles, was Serienjunkies lieben: Spannung, Witz und jede Menge Romantik. Mehr Infos rund ums Buch unter: www.verliebt-in-serie.de",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783732003754"
           }
         ],
-        "publisher": "",
+        "publisher": "Loewe Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 151,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "F",
@@ -38437,19 +38437,19 @@
         "authors": [
           "Abedi, Isabel"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2011-06-28",
+        "description": "Een interview met een fee? Voor Lola is niets te gek. In haar fantasie kan alles, maar als je voor de schoolkrant gaat schrijven, moet je natuurlijk wel de waarheid vertellen. In de klas maken ze een krant en Lola heeft zich samen met haar beste vriendin op het voorpaginaverhaal gestort. Ze besluiten de waterpistoolbandiet die de stad al een tijdje in zijn greep houdt, te pakken te krijgen. Maar dan wordt er een meisje aangereden voor school. Dat is nog veel belangrijker nieuws! Tijdens de flitsactie die dan wordt gehouden, interviewt Lola een automobilist die wel heel erg veel haast lijkt te hebben. Wat is er aan de hand?",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9789000301591"
           }
         ],
-        "publisher": "",
+        "publisher": "Van Holkema & Warendorf",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 150,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "F",
@@ -38557,19 +38557,19 @@
         "authors": [
           "Mebs, Gudrun"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2018-07-25",
+        "description": "»Super«, schreit der Frieder, und die Oma kichert wieder - ein herzerwärmender Kinderbuchklassiker über die liebevolle Beziehung zwischen Enkel und Großmutter! Frieder wünscht sich nichts sehnlicher als einen langen Oma-Frieder-Tag. Vielleicht kann er ausnahmsweise mal zu Hause bleiben, statt zur Schule zu gehen? Schon fühlt er sich ein bisschen krank! Er kann auf keinen Fall zur Schule gehen! Aber was ist das? Die Oma kommt mit Halswickeln, Hustensaft und – noch schlimmer – Kamillentee! So krank ist er nun auch wieder nicht ... Wie gut, dass der Frieder seine Oma hat, und die Oma ihren Frieder! Die Bestsellerautorin Gudrun Mebs erzählt mit unnachahmlicher Lebensfreude und einem Einfallsreichtum, der seinesgleichen sucht. Liebevoll illustriert von Catharina Westphal, ist »Super«, schreit der Frieder, und die Oma kichert wieder ein wunderbares Vorlesebuch für Kinder ab 6 Jahren. Eine humorvolle und warmherzige Geschichte über Familie, Schule und den Alltag, die kleinen und großen Lesern ans Herz wachsen wird.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783733650919"
           }
         ],
-        "publisher": "",
+        "publisher": "S. Fischer Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 126,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "F",
@@ -38617,17 +38617,17 @@
         "authors": [
           "Samson, Gideon"
         ],
-        "publishedDate": "",
+        "publishedDate": "2015-09-01",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "384150356X"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 144,
         "categories": [
           ""
         ],
@@ -38647,17 +38647,17 @@
         "authors": [
           "Szillat,Antje"
         ],
-        "publishedDate": "",
+        "publishedDate": "2015-03",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3551313431"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 176,
         "categories": [
           ""
         ],
@@ -38677,17 +38677,17 @@
         "authors": [
           "Hitchcock, Alfred"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "1973",
+        "description": "Fortsetzung von äDie drei ??? und der unheimliche Dracheä",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3440038823"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 156,
         "categories": [
           ""
         ],
@@ -38857,7 +38857,7 @@
         "authors": [
           "Sol, Mira"
         ],
-        "publishedDate": "",
+        "publishedDate": "2013",
         "description": "",
         "industryIdentifiers": [
           {
@@ -38887,17 +38887,17 @@
         "authors": [
           "Vogel, Maja von"
         ],
-        "publishedDate": "",
+        "publishedDate": "2014",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3440134962"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 208,
         "categories": [
           ""
         ],
@@ -38917,19 +38917,19 @@
         "authors": [
           "Vogel, Maja von"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2023-09-28",
+        "description": "Beim Adventsbasar freuen sich alle auf den Auftritt des Weihnachtsmanns. Doch der nette ältere Herr taucht nicht auf und bleibt auch danach spurlos verschwunden. Können ihn die drei !!! rechtzeitig finden und somit den Adventsbasar retten? Für angehende Detektiv*innen ab 10!",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783551321572"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 209,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -38947,19 +38947,19 @@
         "authors": [
           "Vogel, Maja von"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2023-02-17",
+        "description": "Die drei !!! knacken ihren ersten Fall! Kim, Franzi und Marie gründen den Detektivclub und starten ihre Ermittlungen ... Handys klingeln plötzlich mit einer seltsamen Melodie und versetzen ihre Besitzer in Angst und Schrecken. Was steckt dahinter? Kim, Franzi und Marie nehmen die Ermittlungen auf. Dabei stellen sie fest, dass dieser erste Fall viel gefährlicher ist, als die Detektivinnen jemals geahnt hätten ...",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783440507100"
           }
         ],
-        "publisher": "",
+        "publisher": "Kosmos",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 115,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -39007,17 +39007,17 @@
         "authors": [
           "Wolf, Stefan"
         ],
-        "publishedDate": "",
+        "publishedDate": "2004",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3570150844"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 188,
         "categories": [
           ""
         ],
@@ -39067,17 +39067,17 @@
         "authors": [
           "Wolf, Stefan"
         ],
-        "publishedDate": "",
+        "publishedDate": "2002",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3814403975"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 191,
         "categories": [
           ""
         ],
@@ -39097,7 +39097,7 @@
         "authors": [
           "Wolf, Stefan"
         ],
-        "publishedDate": "",
+        "publishedDate": "2007",
         "description": "",
         "industryIdentifiers": [
           {
@@ -39187,7 +39187,7 @@
         "authors": [
           "Blyton, Enid"
         ],
-        "publishedDate": "",
+        "publishedDate": "19??",
         "description": "",
         "industryIdentifiers": [
           {
@@ -39197,9 +39197,9 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 109,
         "categories": [
-          ""
+          "English fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -39337,17 +39337,17 @@
         "authors": [
           "Jacobi, Brunhilde; Kuhle, Chri"
         ],
-        "publishedDate": "",
+        "publishedDate": "2003",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3617920187"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 141,
         "categories": [
           ""
         ],
@@ -39427,19 +39427,19 @@
         "authors": [
           "Auer, Margit"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2022-10-22",
+        "description": "Wer in der Klasse wird heute ein magisches, sprechendes Tier erhalten? *** BAND 13: Es ist einiges los in der Wintersteinschule: Die Band Tausendsassa gibt ein Konzert in der Stadt! Es ist ja wohl klar, dass Ida, Benni und die anderen unbedingt dabei sein wollen . Aber wie sollen sie an die teuren Karten kommen? Die Freunde schmieden wilde Pläne: Vielleicht können sie die Karten gewinnen? Es gibt einen Wettbewerb, bei dem die Klasse einen Song von Tausendsassa aufführen muss. \"Bravo, bravissimo!\", ruft Tingo, da sind die magischen Tiere mit dabei! Es wird geprobt, gesungen und gelacht. Nur ein Schüler ist nicht fröhlich: Seine Oma ist ins Heim gezogen. Bekommt er vielleicht magische Unterstützung? DIE SCHULE DER MAGISCHEN TIERE: Diese Schule birgt ein Geheimnis: Wer Glück hat, findet hier den besten Freund, den es auf der Welt gibt. Ein magisches Tier. Ein Tier, das sprechen kann. Wenn es zu dir gehört ... *** Viele Bilder, viele kurze Kapitel, viel Lesespaß! Der dreizehnte Band der beliebten Bestseller-Reihe! Jetzt kostenlos herunterladen – die App zur Serie! ***",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783646933185"
           }
         ],
-        "publisher": "",
+        "publisher": "Carlsen",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 273,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "A",
@@ -39457,12 +39457,12 @@
         "authors": [
           "Frixe, Katja"
         ],
-        "publishedDate": "",
+        "publishedDate": "2021",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3401716824"
           }
         ],
         "publisher": "",
@@ -39577,19 +39577,19 @@
         "authors": [
           "Kinney, Jeff"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2020-11-17",
+        "description": "Zugegeben, Familienurlaube sind einfach nicht Gregs Ding. Doch für diese Sommerferien hat seine Mom ganz besondere Pläne: eine Tour mit dem Wohnmobil quer durchs ganze Land. Und es klingt sogar so, als könnte diese Reise richtig cool werden! Jedenfalls so lange, bis Greg und seine Familie auf einem Campingplatz landen, der alles andere als paradiesisch ist. Als es anfängt, wie aus Kübeln zu regnen, steht Greg das Wasser bald bis zum Hals ... Gregs Tagebuch von Jeff Kinney ist eine der erfolgreichsten Kinderbuchserien der Welt. Die humorvollen Comics um Greg Heffley besitzen mittlerweile Kultstatus.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783732594658"
           }
         ],
-        "publisher": "",
+        "publisher": "BASTEI LÜBBE",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 228,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "C",
@@ -39667,17 +39667,17 @@
         "authors": [
           "Maar, Paul"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2007",
+        "description": "Im Traum gerät die kleine Paula in wundersame Länder mit seltsamen Gesetzen. Stets findet sie einen Ausweg - zum Schluss in ein Land, das ihr wirklich sehr gefällt. Ab 5.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3939944041"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 42,
         "categories": [
           ""
         ],
@@ -39697,17 +39697,17 @@
         "authors": [
           "Ohmura, Tomoko"
         ],
-        "publishedDate": "",
+        "publishedDate": "2018-07-16",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3407762046"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 42,
         "categories": [
           ""
         ],
@@ -39757,17 +39757,17 @@
         "authors": [
           "Fromental, Jean Luc / Jolivet,"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2007",
+        "description": "In de loop van het jaar worden bij een familie 365 pinguïns afgeleverd, maar wie zou hen die sturen en vooral: waarom? Groot formaat prentenboek met tekeningen in enkele kleuren. Vanaf ca. 5 jaar.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "9025742513"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 45,
         "categories": [
           ""
         ],
@@ -39817,17 +39817,17 @@
         "authors": [
           "Ferri, Jean-Ives / Conrad Didi"
         ],
-        "publishedDate": "",
+        "publishedDate": "2021-11-03",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3770402065"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 112,
         "categories": [
           ""
         ],
@@ -40027,17 +40027,17 @@
         "authors": [
           "Heinemann, Erich"
         ],
-        "publishedDate": "",
+        "publishedDate": "2018-03-12",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3480401341"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 128,
         "categories": [
           ""
         ],
@@ -40057,19 +40057,19 @@
         "authors": [
           "Wolf, Stefan"
         ],
-        "publishedDate": "",
+        "publishedDate": "1979",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3814401018"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 189,
         "categories": [
-          ""
+          "German language materials"
         ],
         "shelf": "Buc",
         "shelfNumber": "N",
@@ -40087,17 +40087,17 @@
         "authors": [
           "Wolf, Stefan"
         ],
-        "publishedDate": "",
+        "publishedDate": "1982-01",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3814401239"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 181,
         "categories": [
           ""
         ],
@@ -40177,17 +40177,17 @@
         "authors": [
           "Walder, Vanessa; Sieverding, C"
         ],
-        "publishedDate": "",
+        "publishedDate": "2018-06",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3473365521"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 48,
         "categories": [
           ""
         ],
@@ -40237,19 +40237,19 @@
         "authors": [
           "Auer, Margit"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2025-09-01",
+        "description": "Das offizielle Buch zum vierten Film! Ein neues Leinwand-Abenteuer mit den magischen Tieren, erzählt von Margit Auer. Ida freut sich: Miriam kommt für einige Monate an die Wintersteinschule! Doch irgendwas scheint Idas Freundin zu bedrücken. Ob ihr ein magisches Tier helfen kann? Auch Miss Cornfield hat Sorgen – denn die Schule soll verkauft werden! Was passiert mit der magischen Gemeinschaft, wenn alle Kinder auf andere Schulen gehen? Idas Klasse braucht dringend einen Plan ... Mit vielen farbigen Filmfotos und neuen Illustrationen.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783646938586"
           }
         ],
-        "publisher": "",
+        "publisher": "Carlsen",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 204,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "A",
@@ -40267,19 +40267,19 @@
         "authors": [
           "Auer, Margit"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2017-11-30",
+        "description": "Jetzt kostenlos herunterladen – die App zur Serie! *** Wer in der Klasse wird heute ein magisches, sprechendes Tier erhalten? *** BAND 9: Gibt es etwas Schöneres als magische Tiere? Doch auf einmal passiert etwas Schlimmes: Die magischen Tiere versteinern in normale Kuscheltiere – und verwandeln sich nicht mehr zurück! Die Klasse ist verzweifelt, Miss Cornfield ratlos. Alle Hoffnung ruht nun auf den tapferen Tieren, die noch in der magischen Zoohandlung warten – und Eisbär Murphy hat bärenstarke Nerven ... *** DIE SCHULE DER MAGISCHEN TIERE: Diese Schule birgt ein Geheimnis! Wer Glück hat, findet hier den besten Freund, den es auf der Welt gibt. Ein magisches Tier. Ein Tier, das sprechen kann. Wenn es zu dir gehört ... *** Auch die \"Schule der magischen Tiere\"-Fans brauchen im neuen Abenteuer starke Nerven! Es wird spannend! Und wie immer gibt es viele Bilder, viele kurze Kapitel und ganz viel Lesespaß! Der neue Band der Bestseller-Reihe - schon jetzt ein Kinderbuchklassiker!",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783646929959"
           }
         ],
-        "publisher": "",
+        "publisher": "Carlsen",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 242,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "A",
@@ -40357,19 +40357,19 @@
         "authors": [
           "Auer, Margit"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2022-10-22",
+        "description": "Wer in der Klasse wird heute ein magisches, sprechendes Tier erhalten? *** BAND 13: Es ist einiges los in der Wintersteinschule: Die Band Tausendsassa gibt ein Konzert in der Stadt! Es ist ja wohl klar, dass Ida, Benni und die anderen unbedingt dabei sein wollen . Aber wie sollen sie an die teuren Karten kommen? Die Freunde schmieden wilde Pläne: Vielleicht können sie die Karten gewinnen? Es gibt einen Wettbewerb, bei dem die Klasse einen Song von Tausendsassa aufführen muss. \"Bravo, bravissimo!\", ruft Tingo, da sind die magischen Tiere mit dabei! Es wird geprobt, gesungen und gelacht. Nur ein Schüler ist nicht fröhlich: Seine Oma ist ins Heim gezogen. Bekommt er vielleicht magische Unterstützung? DIE SCHULE DER MAGISCHEN TIERE: Diese Schule birgt ein Geheimnis: Wer Glück hat, findet hier den besten Freund, den es auf der Welt gibt. Ein magisches Tier. Ein Tier, das sprechen kann. Wenn es zu dir gehört ... *** Viele Bilder, viele kurze Kapitel, viel Lesespaß! Der dreizehnte Band der beliebten Bestseller-Reihe! Jetzt kostenlos herunterladen – die App zur Serie! ***",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783646933185"
           }
         ],
-        "publisher": "",
+        "publisher": "Carlsen",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 273,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "A",
@@ -40387,19 +40387,19 @@
         "authors": [
           "Auer, Margit"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2025-09-18",
+        "description": "Aufregung in der Wintersteinschule: Wer wird heute ein magisches, sprechendes Tier erhalten? Ida hat ein mulmiges Gefühl im Bauch. Gerade erst ist sie mit ihren Eltern umgezogen, und der erste Schultag steht bevor. Dabei kennt sie doch noch niemand, und ihre beste Freundin Miriam ist weit weg. Da passiert etwas Unerwartetes: Ihre Lehrerin Miss Cornfield verrät ihr ein Geheimnis. Manche Kinder in der Klasse bekommen ein magisches Tier – einen unsichtbaren Freund, der immer an ihrer Seite ist. Und Ida ist die Nächste! Als der selbstbewusste Fuchs Rabbat zu ihr kommt, wendet sich alles: Mit seiner Hilfe kann Ida ihre Schüchternheit überwinden und schafft es, über sich hinauszuwachsen. Auch Idas Sitznachbar, Benni, bekommt endlich seinen magischen Begleiter. Er träumt von einem wilden Raubtier an seiner Seite! Doch als er seinem neuen Freund das erste Mal begegnet, erlebt Benni eine herbe Überraschung. Ob die beiden wirklich zueinander passen? Willkommen in der Schule der magischen Tiere! Kinder erleben fantasievolle Abenteuer, lösen knifflige Alltagsprobleme – und bekommen dabei Hilfe von ganz besonderen Freunden: ihren sprechenden, magischen Tieren. Gemeinsam wachsen sie über sich hinaus, lernen, mutig und füreinander da zu sein. Die beliebte Kinderbuchserie erscheint jetzt in liebevoll illustrierten Neuausgaben. Jeder Band bietet Steckbriefe zu allen Kindern und Tieren sowie ein persönliches Nachwort der Autorin. Ein echtes Highlight für alle! Neu illustrierte Ausgabe: Die Bestseller-Serie in einem neuen, frischen Look mit spannendem Zusatzmaterial. Perfekter Mix aus Schulalltag und Magie: In der Buchreihe helfen magische Tiere den Schulkindern dabei, Herausforderungen zu meistern und die eigenen Ängste und Schwächen zu überwinden. Vermittlung wichtiger Botschaften: Die Geschichten thematisieren Freundschaft, Mut und das Lösen von Konflikten – Werte, durch die Kinder in ihrem Alltag gestärkt werden. Für Jungs und Mädchen ab 8 Jahren: Spannend, einfühlsam und absolut magisch erzählt, mit vielen Bildern und kurzen Kapiteln. Magischer denn je – die Erfolgsreihe mit komplett neuen Illustrationen, Steckbriefen zu allen Figuren und persönlichem Nachwort von Margit Auer!",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783646941173"
           }
         ],
-        "publisher": "",
+        "publisher": "Carlsen",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 175,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "A",
@@ -40417,19 +40417,19 @@
         "authors": [
           "Harrell, Rob"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2022-06-18",
+        "description": "Trollsein ist nicht leicht im Königreich von Niegelungen, findet Spotz. Als der fiese Prinz Roquefort ihn wieder mal beleidigt, bekommt Spotz einen Trollwut-Anfall. Und der Prinz eins auf die Mütze. Oje ... Majestätsbeleidigung! Bevor Spotz nun wegen Hochverrats im Kerker verschmachtet, zieht er lieber in die Welt hinaus, um seinen guten Ruf (ha, ha!) oder zumindest den verschollenen, trollfreundlichen König zu retten. Und so beginnt ein Abenteuer, in dem es von allerhand Märchenfiguren wimmelt, kleine Schweinchen das Fürchten lernen und Spotz seine Trollpower entdeckt ... Kongenial und herzhaft komisch übersetzt von Gabriele Haefs (\"Sofies Welt\", \"Percy Jackson\" u. a.).",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783649644187"
           }
         ],
-        "publisher": "",
+        "publisher": "Coppenrath Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 439,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "A",
@@ -40627,12 +40627,12 @@
         "authors": [
           "Engler, Michael und Birck, Jan"
         ],
-        "publishedDate": "",
+        "publishedDate": "2019",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3961855269"
           }
         ],
         "publisher": "",
@@ -40717,17 +40717,17 @@
         "authors": [
           "Gemmel, Stefan und Sacrï¿½, Mari"
         ],
-        "publishedDate": "",
+        "publishedDate": "2025",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3968430735"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -40867,19 +40867,19 @@
         "authors": [
           "Margil, Irene und Schlï¿½ter, An"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2022-10-22",
+        "description": "Das eingespielte Autorenteam hat bereits mit den Berliner Straßenkickern \"Fußball-Haie\" Erfolg. Nach der WM müssen wohl die Weltmeister in spe ran, und dafür wird eine Fußball-Academy gegründet, die Fußball und Schule gleichermaßen fördern will. Der Protagonist ist Yao, Sohn einer Deutschen und eines Ghanesen, der in einem kleinen Verein spielt und dort einem Talentscout auffällt. Und darf als einer der Ersten in das Fußballinternat einziehen. Doch statt Fußball geht es erstmal um Hausordnung und Unterrichtspläne. Langsam verliert der zurückhaltende Yao seine Scheu, findet Freunde und freut sich darauf, dass es endlich mit dem Training losgeht. antolin.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783551652065"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 161,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "F",
@@ -40957,19 +40957,19 @@
         "authors": [
           "Kinney, Jeff"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2021-11-16",
+        "description": "Greg Heffley und Sport? Das passt einfach nicht zusammen. Nach einem fürchterlichen Trainingstag in der Schule erklärt Greg seine Sportkarriere für offiziell beendet. Doch leider hat Greg die Rechnung ohne seine Mom gemacht. Sie überredet ihn, der Sache eine letzte Chance zu geben und sich für eins der Basketballteams zu bewerben. Wie zu erwarten, sind die Auswahlspiele ein Reinfall, und Greg ist sich sicher, dass er es mal wieder versemmelt hat. Doch dann schafft er es tatsächlich ins Team, wenn auch nur in das schlechteste der ganzen Schule. Die Saison beginnt, und die Chancen, auch nur ein Spiel zu gewinnen, sind gleich null. Aber im Sport ist alles möglich, oder? Und so bekommt Greg im entscheidenden Moment im Spiel den Ball ... Wird er über sich hinauswachsen und einen Treffer landen? Oder wird er es mal wieder vermasseln? Gregs Tagebuch von Jeff Kinney ist eine der erfolgreichsten Kinderbuchserien der Welt. Die humorvollen Comics um Greg Heffley besitzen mittlerweile Kultstatus.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783751709606"
           }
         ],
-        "publisher": "",
+        "publisher": "BASTEI LÜBBE",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 228,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "C",
@@ -40987,19 +40987,19 @@
         "authors": [
           "Kinney, Jeff"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2022-11-07",
+        "description": "Let's rock! Band 17 der beliebten Comic-Roman-Reihe von Bestseller-Autor Jeff Kinney Eigentlich hatte Greg immer nur ein Ziel: eines Tages reich und berühmt zu sein. Doch auch wenn er es toll fände, seinen Namen in Leuchtbuchstaben zu lesen, hält er das Promi-Leben für viel zu anstrengend. Sein Plan: Jemand aus der Familie muss den Job übernehmen. Also beschließt Greg, seinem großen Bruder Rodrick und dessen Band dabei zu helfen, echte Rockstars zu werden. Doch das ist leichter gesagt als getan. Erst recht, wenn der Bandname Folle Vindl lautet. Und auch sonst verlangt ihm der Alltag in der Band so einiges ab: lange Nächte, unbezahlte Auftritte, Streit unter den Bandmitgliedern und Geldsorgen ... Ob Gregs Plan am Ende doch noch aufgeht? Angriff auf die Lachmuskeln garantiert: großer Lesespaß mit Greg! Mit zahlreichen coolen Cartoons von Jeff Kinney Über 275 Millionen verkaufte Bücher weltweit Der Titel ist mit einem Quiz auch bei Antolin gelistet",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783751728775"
           }
         ],
-        "publisher": "",
+        "publisher": "BASTEI LÜBBE",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 228,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "C",
@@ -41017,17 +41017,17 @@
         "authors": [
           "Scharmacher-Schreiber, Kristin"
         ],
-        "publishedDate": "",
+        "publishedDate": "2022-06",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3649641801"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 184,
         "categories": [
           ""
         ],
@@ -41047,19 +41047,19 @@
         "authors": [
           "Scharmacher-Schreiber, Kristin"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2023-03-24",
+        "description": "Innas kleine Inselwelt in Gefahr! Inna ist sich sicher: Ihr kleiner Bruder Immo hat ein Geheimnis. Ständig macht er komische Andeutungen und verschwindet für Stunden. Als Inna ihm auf die Schliche kommt, ist es fast schon zu spät. Denn eines Morgens ist das Ostende von Muschelsande über und über mit feinem weißen Sand bedeckt! Ob das etwas mit dem kleinen Sandtroll zu tun hat, mit dem sich Immo immer heimlich trifft? Tatsächlich: Das Volk der Sandtrolle ist zurückgekehrt! Das ist gar nicht gut, weiß Inna von ihren Großeltern, denn nicht alle Sandtrolle sind so niedlich und harmlos wie Immos neuer Freund!",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783649646426"
           }
         ],
-        "publisher": "",
+        "publisher": "Coppenrath Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 166,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "C",
@@ -41197,17 +41197,17 @@
         "authors": [
           "Silvestro, Annie und Mai-Wyss,"
         ],
-        "publishedDate": "",
+        "publishedDate": "2024",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3855815887"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -41227,19 +41227,19 @@
         "authors": [
           "Till, Jochen"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2023-03-24",
+        "description": "Die neue Leseanfänger-Reihe für alle Dino-Fans ab 6 Jahren - mit einfachen Sätzen, vielen Bildern und spannenden Dino-Fakten nach jedem Kapitel. Kaum ist der kleine T-Rex aus dem Ei geschlüpft, stellt er das Leben seiner Eltern ganz schön auf den Kopf. Nicht nur, dass er statt GROOAR viel lieber BOING heißen will. Auch sonst befolgt er nicht die Regeln, die seine Eltern ihm für seinen ersten Tag im Wald mitgeben: 1. Alles anbrüllen und 2. alle fressen, die kleiner sind als er. Das Triceratops-Mädchen Pling zeigt sich zumindest wenig beeindruckt von Boings Brüll- und Fress-Versuchen. Dafür stellt sie Boing ihre Dino-Bande vor und bringt ihm alles bei, worauf es beim Leben in der Urzeit wirklich ankommt: Freunde finden, Spaß haben ... und sich nicht von den großen Fleischfressern erwischen lassen!",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783649671619"
           }
         ],
-        "publisher": "",
+        "publisher": "Coppenrath Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 74,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "E",
@@ -41287,19 +41287,19 @@
         "authors": [
           "Wilke, Jutta"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2023-01-19",
+        "description": "Eine Detektivin mit Herz & Humor! Finja ist sauer! Ihr Papa hat überhaupt keine Zeit mehr für sie und Emil hat nur noch Augen für seine neue Freundin Juma. Überhaupt scheinen alle im Viertel den Verstand verloren zu haben. Kreuz und quer wird sich verliebt. Und dann wird auch noch Lotto-Werner verhaftet! Zum Glück ist Finja eine echte Detektivin und wird diesen Fall lösen. Und zwar ganz allein! Auf einen Freund wie Emil kann sie nämlich gut verzichten – und erst recht auf diese Juma mit den unfassbar blauen Augen und der coolen pinken Haarsträhne ... Oder etwa nicht? Ein Krimi für Kinder ab 10 Jahren",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783649671190"
           }
         ],
-        "publisher": "",
+        "publisher": "Coppenrath Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 248,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "C",
@@ -41347,17 +41347,17 @@
         "authors": [
           "Engler, Michael"
         ],
-        "publishedDate": "",
+        "publishedDate": "2023",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3649637065"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -41377,17 +41377,17 @@
         "authors": [
           "Finsterbusch, Monika"
         ],
-        "publishedDate": "",
+        "publishedDate": "2023-02",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3649644010"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -41437,19 +41437,19 @@
         "authors": [
           "Beauchesne, Lou"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2020-07-02",
+        "description": "Über die Liebe zu Büchern und die Kraft der Freundschaft Anton ist groß, stark, mutig und haarig. Kein Wunder, schließlich ist er ein Bison. Und außerdem der Held in einem Buch. Das Buch gehört Louis, einem kleinen Jungen, der etwas schüchtern und kein bisschen haarig ist. Die beiden sind die allerbesten Freunde und immer zusammen ... bis zu dem Tag, an dem ein dummer Zufall sie trennt: Anton landet versehentlich in der Bibliothek! Ob er Louis je wiedersieht? Eine bezaubernde Geschichte mit hinreißenden Bildern – für alle, die Bücher lieben!",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783551553966"
           }
         ],
-        "publisher": "",
+        "publisher": "Carlsen",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 50,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "T",
@@ -41467,7 +41467,7 @@
         "authors": [
           "Kramer, Irmgard"
         ],
-        "publishedDate": "",
+        "publishedDate": "2014",
         "description": "",
         "industryIdentifiers": [
           {
@@ -41477,7 +41477,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 172,
         "categories": [
           ""
         ],
@@ -41497,7 +41497,7 @@
         "authors": [
           "Kramer, Irmgard"
         ],
-        "publishedDate": "",
+        "publishedDate": "2015",
         "description": "",
         "industryIdentifiers": [
           {
@@ -41707,19 +41707,19 @@
         "authors": [
           "Siegner, Ingo"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2006",
+        "description": "Fröhliche Weihnachten, kleiner Drache Kokosnuss! Mitten im Winter bekommen der kleine Drache Kokosnuss und seine Freundin Matilda Besuch von zwei komischen Gestalten: Die Pinguine Greta und Pelle sind auf der Suche nach dem Südpol. Südpol? Nie gehört! Aber gemeinsam werden sie den Weg bestimmt finden. Ihre abenteuerliche Reise führt die Freunde in die Nördlichen Wälder zum Weihnachtsdorf. Kokosnuss, der bislang noch nie etwas vom Weihnachtsfest gehört hat, ist begeistert. Und als er dann den Weihnachtsmann höchstpersönlich kennen lernt, hat Kokosnuss eine tolle Idee: In diesem Jahr wird auch auf der Dracheninsel Weihnachten gefeiert! Ideal für Leseanfänger: extragrosse Schrift, übersichtliches Layout Eine fantasievolle Geschichten von Freundschaft, Hilfsbereitschaft und Mut Ingo Siegner, 1965 in Hannover geboren, wuchs in Grossburgwedel auf. Nach Schule und Zivildienst wurde er Sparkassenkaufmann, ging als Au-Pair nach Frankreich, steckte seine Nase in die Universität und landete schliesslich bei Vamos, einem hannoverschen Veranstalter für Familienreisen. Auf vielen Reisen erfand er für die Kinder fantastische Geschichten. Nebenher brachte er sich das Zeichnen bei. Mit seinen Büchern vom kleinen Drachen Kokosnuss, die in mehrere Sprachen übersetzt sind, eroberte er auf Anhieb die Herzen der jungen LeserInnen. Ingo Siegner lebt als Autor und Illustrator in Hannover.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3570132021"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 64,
         "categories": [
-          ""
+          "Children's stories"
         ],
         "shelf": "Buc",
         "shelfNumber": "C",
@@ -41737,17 +41737,17 @@
         "authors": [
           "Fischer-Hunhold, Alexandra"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2003",
+        "description": "In den 6 Reiterferiengeschichten dreht sich alles - ganz klar - um Pferde. Melina träumt von Reiterferien, liegt aber mit Windpocken im Bett. Der große Bruder von Anna hält sich für \"megacool\" und hat seine 1. Reitstunde, die mit schmerzenden Po und der Bitte endet, dass die kleine Schwester Anna ihm doch Reitstunden geben möge. Vera setzt sich erfolgreich für Komet ein, ihr Lieblingspferd darf deshalb nicht verkauft werden. Lea und Jan reiten im Nebel aus und entdecken vermeintliche Schmuggler, während Kara in die Reiterferien geschickt wird, obwohl ihr Pferde gleichgültig sind. Schließlich bleiben auch Tante Pollys Isländer vor dem Verkauf verschont, da die Reiterferienkinder für die Rettung eines Pferdes reich belohnt werden und der Tante unter die Arme greifen können. Vom Verlag für junge Leseprofis ab 8 empfohlen, können bereits jüngere Kinder der Handlung mühelos folgen. Der Band ist großzügig mit Farbillustrationen ausgestattet. Empfohlen.. - 6 Geschichten rund um das Thema Reitstunden und Lieblingspferde. Es geht z.B. um die 1. Reitstunde, die mit schmerzendem Po endet, ums Kranksein, obwohl doch die Reiterferien vor der Tür stehen. Ab 8.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3785547846"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 57,
         "categories": [
           ""
         ],
@@ -41767,17 +41767,17 @@
         "authors": [
           "Mannel, Beatrix"
         ],
-        "publishedDate": "",
+        "publishedDate": "2004",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3785551630"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 59,
         "categories": [
           ""
         ],
@@ -41827,19 +41827,19 @@
         "authors": [
           "Sol, Mira"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2014-03-05",
+        "description": "Endlich, Felipe ist aus Mexiko zurück! Aber statt verliebter Zweisamkeit wartet auf Franzi und ihre Detektivkolleginnen Marie und Kim schon der nächste Fall. Eine Maya-Maske wurde aus dem Stadtmuseum gestohlen! Wer steckt dahinter? Warum behindert die Museumsleitung die Ermittlungen? Die Spur führt Franzi tief in den weit verzweigten Museumskeller, wo sie allen Mut zusammennehmen muss ... Die drei !!! sind die allerbesten Freundinnen und erfolgreiche Detektivinnen. Mutig und clever lösen sie jeden noch so kniffligen Fall und sind zusammen ein unschlagbares Team.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783440143957"
           }
         ],
-        "publisher": "",
+        "publisher": "Kosmos",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 126,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "A",
@@ -41857,17 +41857,17 @@
         "authors": [
           "Wich, Henriette; Vogel von, Ma"
         ],
-        "publishedDate": "",
+        "publishedDate": "2016-09-14",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3440150380"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 288,
         "categories": [
           ""
         ],
@@ -41887,19 +41887,19 @@
         "authors": [
           "Flegel, Sissi"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2016-04-04",
+        "description": "Kommt in die Klasse 4a und lernt Magnus und seine Freunde kennen – in Sissi Flegels \"Klassensprecher der Spitzenklasse\" jetzt als eBook bei jumpbooks. Eigentlich hat Magnus sich auf das neue Schuljahr gefreut. Sein bester Freund Fred ist wieder da, nach den Ferien haben die Kinder der vierten Klasse sich einiges zu erzählen und auch ihre Lieblingslehrerin Frau Hörvelsinger ist zurück. Doch dann taucht ein neuer Junge auf – Losander. Er kann Streit schlichten, besser Fußball spielen als jeder andere und hat immer einen coolen Spruch auf den Lippen. Klar, dass alle Jungs mit ihm befreundet sein wollen und die Mädchen für seine schwarzen Locken und die schönen Augen schwärmen. Die Sache hat nur einen Haken: Magnus ist eifersüchtig. Denn Losander drängt sich nicht nur zwischen ihn und seine Freunde, sondern macht ihm auch noch bei der bevorstehenden Klassensprecher-Wahl Konkurrenz. Hat Magnus trotzdem noch eine Chance? Jetzt als eBook kaufen und genießen: \"Klassensprecher der Spitzenklasse\" von Sissi Flegel. Wer liest, hat mehr vom Leben: jumpbooks – der eBook-Verlag für junge Leser.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783960530442"
           }
         ],
-        "publisher": "",
+        "publisher": "jumpbooks",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 133,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "A",
@@ -42097,19 +42097,19 @@
         "authors": [
           "Brandt, Ina"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2019-01-14",
+        "description": "Gerade erst mit ihrer Familie aufs Land gezogen, trifft Flora im Wald auf eine kleine Eule, die ihr auf Schritt und Tritt folgt. Als ein Brief auftaucht, der von einem goldenen Geheimnis erzählt, ist sich Flora sicher: Ihre neue Freundin will ihr etwas sagen. Können die beiden zusammen das Rätsel lösen? Einem weiteren Geheimnis kommen Flora und ihre neue Eulenfreundin Goldwing auf die Spur, bei dem ihre Hilfe dringend benötigt wird. Der kleine Fuchs Silberpfote braucht dringend ihre Hilfe. Nun hängt alles von Goldwing und ihren Zauberkräften ab ... Dieser Sammelband enthält die Bände: Eulenzauber (1) Ein goldenes Geheimnis Eulenzauber(2) Rettung für Silberpfote",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783401808291"
           }
         ],
-        "publisher": "",
+        "publisher": "Arena Verlag GmbH",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 228,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "T",
@@ -42127,19 +42127,19 @@
         "authors": [
           "Brandt, Ina"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2024-02-02",
+        "description": "Ein magisches Abenteuer rund um Flora und ihre Zaubereule Goldwing! Ihrer besten Freundin etwas verheimlichen? Das würde Flora nie machen. Doch Miri verhält sich komisch und dann sagt sie auch noch ihr gemeinsames Limonadetrinken ab! Total blöd findet Flora das. Warum hat Miri ein Geheimnis vor ihr? Gerade als sich die beiden wieder besser verstehen, taucht ihre Zaubereule Goldwing auf und braucht Floras Hilfe, um herauszufinden, woher das viele Wasser im Turm bei der alten Ruine im Wald kommt. Jetzt muss Flora nicht nur ihre Freundschaft zu Miri retten, sondern sie ist auch einem jahrhundertealten Geheimnis auf der Spur ... Eine neue spannende Geschichte von Bestseller-Autorin Ina Brandt für alle Kinder ab 8. Mehr Infos zur erfolgreichen Kinderbuchreihe unter www.eulenzauber-lesen.de. Jede Geschichte kann als Einzelband gelesen werden! Die Reihe ist auf Antolin.de gelistet. Weitere Bücher aus der Reihe \"Eulenzauber\": Band 1: Ein goldenes Geheimnis Band 2: Rettung für Silberpfote Band 3: Eine wunderbare Freundschaft Band 4: Magie im Glitzerwald Band 5: Rätsel um die Goldfeder Band 6: Hilfe für das kleine Fohlen Band 7: Geheimnisvoller Edelstein Band 8: Ein neuer Freund für Goldwing Band 9: Der große Herzenswunsch Band 10: Im Kreis der Goldflügel Band 11: Der Ruf des Waldkauzes Band 12: Die magische Botschaft Band 13: Das Geheimnis des weißen Pferdes Band 14: Der goldene Hirsch Band 15: Der verwunschene See Band 16: Sterne voller Magie Entdecke die Abenteuer von \"Zaubereulen in Federland\": Band 1: Das Geheimnis von Athenaria Band 2: Die Magie des Feuerbrunnens Band 3: Auf der Spur des Goldvogels Band 4: Ein kostbares Weihnachtsgeschenk",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783401810720"
           }
         ],
-        "publisher": "",
+        "publisher": "Arena Verlag GmbH",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 116,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "T",
@@ -42157,17 +42157,17 @@
         "authors": [
           "Lang, Feline"
         ],
-        "publishedDate": "",
+        "publishedDate": "2016-02-15",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3522504909"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 144,
         "categories": [
           ""
         ],
@@ -42187,17 +42187,17 @@
         "authors": [
           "Lang, Feline"
         ],
-        "publishedDate": "",
+        "publishedDate": "2016-02-15",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3522504917"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 144,
         "categories": [
           ""
         ],
@@ -42277,19 +42277,19 @@
         "authors": [
           "Rapley, Belinda"
         ],
-        "publishedDate": "",
+        "publishedDate": "2015-03-03",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3845807792"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 176,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "T",
@@ -42337,19 +42337,19 @@
         "authors": [
           "Bosse, Sarah"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2019-06-19",
+        "description": "Nach einem Autounfall kommt Annas kleine Cousine Nora auf den Ponyhof im Mühlental und Annas Familie kümmert sich um das geschockte Mädchen. Doch nichts scheint zu helfen, bis Nora schließlich ihre Liebe zu den Ponys entdeckt und nach und nach auftaut. Gar nicht so einfach für Anna: Auf einmal dreht sich alles nur noch um Nora. Anna kann nicht zu dem lang ersehnten Reitturnier und dann soll sie auch noch ihr geliebtes Pony Fee mit Nora teilen ... Band 2 der erfolgreichen Ponyhof-Mühlental-Reihe von Sarah Bosse, neu illustriert von Cathy Ionescu",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783649633686"
           }
         ],
-        "publisher": "",
+        "publisher": "Coppenrath Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 93,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "T",
@@ -42457,19 +42457,19 @@
         "authors": [
           "Diverse"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2016-09",
+        "description": "Warum schmeckt Wasser salzig? Wer macht die kleinen Haufen im Watt? Was passiert mit Plastik im Meer? Gut verständliche Antworten auf Kinderfragen zu dem Thema Wasser, Strand und Meer stehen in Pixi Wissen Band 92. Die Reihe Pixi Wissen bringt Sachthemen für Grundschulkinder auf den Punkt. Von Experten und Pädagogen geprüft. Pixi Wissen - zum Sammeln, zum Mitnehmen, zum Lernen! Einfach gut erklärt.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783551241757"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 34,
         "categories": [
-          ""
+          "Juvenile Nonfiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "W",
@@ -42637,19 +42637,19 @@
         "authors": [
           "Rosslow, Barbara"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2023-06-22",
+        "description": "Kleiner Streuner, große Magie Der kleine Streunerkater Cosmo kann es kaum glauben: Er ist als Tiergefährte auserwählt worden und wird an die Zauberschule von Wickfield geschickt. Dort soll er ausgebildet werden, damit er später einem Zauberkind dienen kann. Doch irgendwie läuft alles schief: Beim Besenreiten wird ihm ständig übel, dann vermasselt er seine Prüfung in Kräuterschnüffelkunde und zu allem Übel wird er ausgerechnet dem tollpatschigen Zaubermädchen Aywa zugeteilt. Doch es kommt noch schlimmer: Cosmo stellt fest, dass er zaubern kann – was für Tiere streng verboten ist. Und das entgeht auch den dunklen Magiern nicht ...",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783649646716"
           }
         ],
-        "publisher": "",
+        "publisher": "Coppenrath Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 234,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "A",
@@ -42667,17 +42667,17 @@
         "authors": [
           "Sabbag, Britta und Lange, Igor"
         ],
-        "publishedDate": "",
+        "publishedDate": "2020-07-23",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3845834323"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 128,
         "categories": [
           ""
         ],
@@ -42727,17 +42727,17 @@
         "authors": [
           "Osborne, Mary Pope"
         ],
-        "publishedDate": "",
+        "publishedDate": "2015-08-24",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3785581963"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 80,
         "categories": [
           ""
         ],
@@ -42817,17 +42817,17 @@
         "authors": [
           "Stuart, Scott "
         ],
-        "publishedDate": "",
+        "publishedDate": "2023-06",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3649645300"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -42847,17 +42847,17 @@
         "authors": [
           "Wagener, Gerda u.a."
         ],
-        "publishedDate": "",
+        "publishedDate": "2023-08",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3855816026"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -42877,17 +42877,17 @@
         "authors": [
           "Simonetti, Riccardo"
         ],
-        "publishedDate": "",
+        "publishedDate": "2019-12",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "396096109X"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 32,
         "categories": [
           ""
         ],
@@ -43237,12 +43237,12 @@
         "authors": [
           "Goscinny, Renï¿½"
         ],
-        "publishedDate": "",
+        "publishedDate": "2003",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3770400054"
           }
         ],
         "publisher": "",
@@ -43327,17 +43327,17 @@
         "authors": [
           "Till, Jochen und Frey, Raimund"
         ],
-        "publishedDate": "",
+        "publishedDate": "2023-06",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3649643189"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -43537,19 +43537,19 @@
         "authors": [
           "Herzog, Anna"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2023-06-13",
+        "description": "Als Jacob eines Morgens von der Dusche aufgefordert wird, um Mitternacht in den Garten zu kommen, ahnt er, dass nichts mehr normal ist. Denn dort trifft er auf ein geheimnisvolles, tropfnasses Mädchen – und ehe er weiß, wie ihm geschieht, steigt er schon durch ein Mauseloch in die Tiefen der Erde hinab, um die Welt zu retten. Ein Glück, dass seine besten Freunde Taio und Lili ihm beistehen. Pech, dass auch seine nervige kleine Schwester Putte mitkommt. Leider wird es dann ziemlich gefährlich. Für die Welt, aber auch für die vier Kinder, denn die Elementarwesen haben es auf sie abgesehen. Echt unterirdisch! Der erste Band einer magischen Abenteuerreihe im Zeichen der vier Elemente für Kinder ab 9 Jahre - irre witzig erzählt von Anna Herzog, spektakulär illustriert von Mandy Schlundt.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783649646730"
           }
         ],
-        "publisher": "",
+        "publisher": "Coppenrath Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 214,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "A",
@@ -43807,19 +43807,19 @@
         "authors": [
           "Rosslow, Barbara"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2024-02-07",
+        "description": "In dieser Insekten-Gang findet jeder seinen Platz Als Jimmy im Bienenstock das Licht der Welt erblickt, denken alle: Was ist denn das für ein dicker Brummer? Warum isst er so viel, warum brummt er so laut, warum ist er viel zu groß geraten? Niemand ahnt, warum Jimmy so anders ist – am allerwenigsten er selbst. Aber dann lernt er den schusseligen Maikäfer Bruno, die schüchterne Schmeißfliege Helga und Oscar, den Regenwurm (pardon: die Würgeschlange), kennen. Die vier gründen den Club der dicken Brummer. Und als Jimmy die Hummelprinzessin Bonnie trifft, ändert sich alles für ihn ...",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783649648543"
           }
         ],
-        "publisher": "",
+        "publisher": "Coppenrath Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 179,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "F",
@@ -43837,17 +43837,17 @@
         "authors": [
           "Zephaniah, Benjamin"
         ],
-        "publishedDate": "",
+        "publishedDate": "2024-01-09",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3649671719"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -43867,19 +43867,19 @@
         "authors": [
           "Osborne, Mary"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2017-06-19",
+        "description": "Anne und Philipp besuchen die berühmte Weltausstellung in Paris. Sie sollen im Auftrag Merlins vier Zauberer suchen und sie nach ihren Geheimnissen befragen. Doch auch ein böser Magier interessiert sich für die Männer mit den besonderen Fähigkeiten. Werden die Geschwister es schaffen, die Zauberer vor ihm zu finden?Die beliebte Kinderbuch-Reihe von Bestsellerautorin Mary Pope Osborne! Die Geschwister Anne und Philipp reisen mit dem magischen Baumhaus durch die Zeit. Sie erleben spannende Abenteuer, entdecken ferne Länder und lernen viele berühmte Persönlichkeiten kennen.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783732010455"
           }
         ],
-        "publisher": "",
+        "publisher": "Loewe Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 103,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "G",
@@ -43897,19 +43897,19 @@
         "authors": [
           "osborne, Mary"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2017-06-19",
+        "description": "+ Bücher, die Kinder gerne lesen wollen + Beliebte Themen: Abenteuer, Tiere und fremde Länder + Mit vielen Illustrationen + Bereits über 10 Millionen verkaufte Bücher der Baumhaus-Reihe + Ausgewogenes Text-Bild-Verhältnis + Große Schrift + Kurze Kapitel + Das Baumhaus bringt Anne und Philipp ins Viktorianische London. Dort sollen sie dem Schriftsteller Charles Dickens zur Seite stehen. Doch als die Geschwister ihn aufspüren, sind sie ratlos: Charles ist reich und berühmt. Warum sollte er ihre Hilfe benötigen? Erst nach einem gruseligen Erlebnis erkennen die beiden, welche bösen Geister den Schriftsteller wirklich quälen. Denn in Londons bunt belebten Straßen ist nichts, wie es scheint ... Komm mit auf die Reise im magischen Baumhaus! Rätselhafte Abenteuer in fremden Welten und längst vergangenen Zeiten erwarten dich auch in den anderen Bänden. Die beliebte Kinderbuch-Reihe von Bestsellerautorin Mary Pope Osborne! Die Geschwister Anne und Philipp reisen mit dem magischen Baumhaus durch die Zeit. Sie erleben spannende Abenteuer, entdecken ferne Länder und lernen viele berühmte Persönlichkeiten kennen. Mehr Infos zur Reihe und tolle Extras unter: www.MagischesBaumhaus.de",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783732010547"
           }
         ],
-        "publisher": "",
+        "publisher": "Loewe Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 103,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "G",
@@ -43927,19 +43927,19 @@
         "authors": [
           "Gehm, Franziska"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2014-08-11",
+        "description": "Eine Freundin muss her, und zwar sofort. Sonst machen sich Daka und Silvania sofort wieder zurück auf den Weg nach Transsilvanien. Dort kann man wenigstens ungestört durch die Gegend fliegen und nachts in die Schule gehen! Ganz anders in ihrer neuen Heimat Deutschland - hier lauern an jeder Ecke Gefahren. Wie fährt man bitte schön Rolltreppe? Und wie bringt man eine Straßenbahn zum Anhalten? Auch der erste Schultag wird zur reinsten Katastrophe, doch mit Helene ist Rettung in Sicht - und vielleicht auch die erste beste Freundin ... Franziska Gehms lustige Reihe für Mädchen ab 10 Jahren begleitet die halb-vampirischen Teenie-Schwestern Daka und Silvania durch ihren Alltag mit Eltern und Schule, aber auch durch Abenteuer mit bissigen Fledermäusen und der ersten Liebe. Unterstützt werden die paranormalen Heldinnen von Helene, deren Freundschaft allen Unterschieden, Hindernissen und Gefahren trotzt.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783732003037"
           }
         ],
-        "publisher": "",
+        "publisher": "Loewe Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 146,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "F",
@@ -43957,19 +43957,19 @@
         "authors": [
           "Kinney, Jeff"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2023-11-17",
+        "description": "Schul-Chaos mit Greg: Band 18 der beliebten Comic-Roman-Reihe von Bestseller-Autor Jeff Kinney Eigentlich fand Greg Schule immer ziemlich doof. Hausaufgaben machen? Für Mathetests büffeln? Schulbücher lesen? Null Bock! Als seine Schule bei einem landesweiten Test so schlecht abschneidet, dass sie geschlossen werden soll, ist Greg daher nicht allzu traurig. Doch dann erfährt er, dass er nicht auf dieselbe Schule kommen soll wie sein bester Freund Rupert. Und das findet Greg gar nicht toll. Kann er das Ruder noch rumreißen und die Schließung verhindern? Oder muss Greg wirklich auf einer völlig neuen Schule noch mal von vorne anfangen? Keine Frage: Ein Plan muss her! Angriff auf die Lachmuskeln garantiert: großer Lesespaß mit Greg! Mit zahlreichen coolen Cartoons von Jeff Kinney Über 275 Millionen verkaufte Bücher weltweit",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783751754903"
           }
         ],
-        "publisher": "",
+        "publisher": "BASTEI LÜBBE",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 228,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "C",
@@ -44107,17 +44107,17 @@
         "authors": [
           "Gugger, Rebecca und Rï¿½thlisber"
         ],
-        "publishedDate": "",
+        "publishedDate": "2025",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "319329621X"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -44197,17 +44197,17 @@
         "authors": [
           "Kim Cornelius Detloff"
         ],
-        "publishedDate": "",
+        "publishedDate": "2021-12-16",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3866594119"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 64,
         "categories": [
           ""
         ],
@@ -44227,17 +44227,17 @@
         "authors": [
           "Niessen, Gerigk"
         ],
-        "publishedDate": "",
+        "publishedDate": "2024",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3649646498"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -44287,17 +44287,17 @@
         "authors": [
           "Schriever, Anja"
         ],
-        "publishedDate": "",
+        "publishedDate": "2012",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3815578515"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -44347,19 +44347,19 @@
         "authors": [
           "Till, Jochen und Frey, Raimund"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2024-06-03",
+        "description": "Kracher für Dino-Fans! Es grollt, die Erde bebt und ein dunkler Schatten legt sich über den Urwald. Ob das ein mieser Fleischfresser ist, der Jagd auf T-Rex Boing und seine Freunde machen will? Schon nimmt die Dino-Bande Reißaus, während das Urzeitmonster hoch in den Wolken tobt und ihnen erst eiskalte Steine und dann helle Blitze hinterherschleudert. Und damit wird es für alle im Dschungel brandgefährlich ... Lustige Dino-Reihe von Jochen Till und Raimund Frey Für Leseanfänger (2. Lesestufe) Große Schrift, einfache Sätze Illustrationen Dino-Fakten nach jedem Kapitel Mit Quizfragen bei Antolin",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783649649564"
           }
         ],
-        "publisher": "",
+        "publisher": "Coppenrath Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 69,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "E",
@@ -44467,19 +44467,19 @@
         "authors": [
           "Auer, Margit"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2015-07-02",
+        "description": "Jetzt kostenlos herunterladen – die App zur Serie! *** Wer in der Klasse wird heute ein magisches, sprechendes Tier erhalten? *** BAND 3: Als Eddie die witzige Fledermaus Eugenia bekommt, wären alle aus der Klasse gern an seiner Stelle. Fast alle. Ein Mädchen nämlich will gar kein magisches Tier haben. Ob die Lehrerin Miss Cornfield damit einverstanden ist? Die große Lesenacht steht an. Doch für einige Kinder nimmt der Abend eine gefährliche Wendung: Sie finden sich im gruseligen \"Keller des Grauens\" wieder – gefangen tief unter der Schule. Können die magischen Tiere ihnen helfen? *** DIE SCHULE DER MAGISCHEN TIERE: Diese Schule birgt ein Geheimnis: Wer Glück hat, findet hier den besten Freund, den es auf der Welt gibt. Ein magisches Tier. Ein Tier, das sprechen kann. Wenn es zu dir gehört ... *** Viele Bilder, viele kurze Kapitel, viel Lesespaß! Der dritte Band der beliebten Bestseller-Reihe!",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783646925012"
           }
         ],
-        "publisher": "",
+        "publisher": "Carlsen",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 225,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "A",
@@ -44527,19 +44527,19 @@
         "authors": [
           "Blyton, Enid"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2005",
+        "description": "Im Internat Lindenhof herrscht große Aufregung: Für das Abschlussfest soll ein Theaterstück einstudiert werden. Hanni und Nanni sind mit Feuer und Flamme dabei. Doch kurz vor dem großen Tag droht die Aufführung zu platzen. Jemand hat mit Carlottas Schere die Kostüme zerschnitten! Wer kann das gewesen sein? Hanni und Nanni haben einen Verdacht...",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3505121967"
           }
         ],
-        "publisher": "",
+        "publisher": "Egmont Schneiderbuch",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 154,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -44557,19 +44557,19 @@
         "authors": [
           "Blyton, Enid"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2005",
+        "description": "Hanni und Nanni sind wie immer mittendrin, wenn es um Späße und Abenteuer im Internat Lindenhof geht. Diesmal wird ein bunter Abend der größte Erfolg des gesamten Schuljahres, und eine Geburtstagsfeier um Mitternacht bildet für die Zwillinge den Höhepunkt aller Heimlichkeiten.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3505121800"
           }
         ],
-        "publisher": "",
+        "publisher": "Egmont Schneiderbuch",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 160,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -44587,17 +44587,17 @@
         "authors": [
           "Blyton, Enid"
         ],
-        "publishedDate": "",
+        "publishedDate": "1997",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3505106682"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 151,
         "categories": [
           ""
         ],
@@ -44618,18 +44618,18 @@
           "Stewner, Tanya"
         ],
         "publishedDate": "2017",
-        "description": "",
+        "description": "ENDLICH AUCH FÜR JÜNGERE LESER AB 6 JAHREN: NEUE ABENTEUER MIT LILIANE SUSEWIND! Von Bestsellerautorin Tanya Stewner – mit großer Fibelschrift und fröhlich-bunten Bildern Lillis Freundin hat ein Meerschweinchen bekommen! Doch es scheint sehr traurig zu sein. Was ist nur mit ihm los? Zum Glück kann Lilli mit Tieren sprechen. So findet sie schnell heraus, was dem kleinen Meerschwein fehlt. Ob sie ihm helfen kann, wieder glücklich zu werden? Ein wunderbares und warmherziges Abenteuer rund um wahre Freundschaft für alle Fans von Liliane Susewind Mit zauberhaften Bildern von Florentine Prechtel. Serie bei Antolin gelistet. Alle Bücher der Bestsellerserie ab 6 Jahren: Liliane Susewind – Ein kleiner Esel kommt groß raus Liliane Susewind – Ein Meerschwein ist nicht gern allein Liliane Susewind – Viel Gerenne um eine Henne Liliane Susewind – Ein Nilpferd auf dem Zebrastreifen Liliane Susewind – Extra-Punkte für den Dalmatiner Liliane Susewind – Schwarze Kater bringen Glück Liliane Susewind – Ein kleiner Hund mit großem Herz Liliane Susewind – Drei Waschbären sind keiner zu viel Liliane Susewind – Ein Eichhörnchen hat's eilig Liliane Susewind – Ein Pony mit Flausen im Kopf Liliane Susewind – Ein Hase fällt nicht auf die Nase Liliane Susewind – Ein Luchs legt los Liliane Susewind – Ein Lämmchen im Wolfspelz Liliane Susewind – Eine Freundin für den Fuchs Liliane Susewind – Augen auf, kleine Ziege! Weitere Bände in Vorbereitung. Entdecke auch die Liliane-Susewind-Serie für Kinder ab 8 Jahren!",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783733601423"
           }
         ],
-        "publisher": "",
+        "publisher": "S. Fischer Verlag",
         "publishingLocation": "",
-        "pageCount": 0,
+        "pageCount": 82,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -44707,19 +44707,19 @@
         "authors": [
           "Auer, Margit"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2018-06-07",
+        "description": "Jetzt kostenlos herunterladen – die App zur Serie! *** Auf in die Ferien – mit einem magischen, sprechenden Tier! *** BAND 3: Geister, Geheimnisse und Mitternachtspartys! Henri und sein magischer Leopard Leander machen Urlaub in einem echten Gespensterschloss. Dort wohnen nämlich Henris Großeltern. Dumm nur, dass seine eingebildeten Kusinen auch da sind. Höchste Zeit für einen Gruselstreich! Doch plötzlich spukt es wirklich im Schloss. Zum Glück hat Henri mit seinem Leoparden Leander den besten Geisterjäger der Welt ... *** DIE SCHULE DER MAGISCHEN TIERE - Endlich Ferien: In der Schule der magischen Tiere heißt es: Endlich Ferien! Die magischen Tiere packen ihre Koffer – und das Abenteuer beginnt ... Ein spannender Ferienkrimi in kurzen Kapiteln – mit echtem magischem Tier. *** Viel Spaß mit dem dritten Ferienabenteuer der Bestseller-Reihe! ***",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783646929119"
           }
         ],
-        "publisher": "",
+        "publisher": "Carlsen",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 229,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -44737,19 +44737,19 @@
         "authors": [
           "Auer, Margit"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2025-09-18",
+        "description": "Mysteriöse Löcher und jede Menge Ärger Ida freut sich riesig, als ihre beste Freundin Miriam zu Besuch kommt. Soll sie ihr von Rabbat, ihrem magischen Fuchs, erzählen? Das ist eigentlich streng geheim. Aber beste Freundinnen haben doch keine Geheimnisse voreinander, oder? Ihre Mitschülerin Anna-Lena hat dagegen Lampenfieber: Sie soll die Hauptrolle im Schultheater spielen. Leider fühlt sie sich so gar nicht wie eine Heldin und zweifelt an sich selbst. Ob ein magisches Tier ihr helfen würde? Schoki dagegen hat ganz andere Sorgen. Er muss vorübergehend bei seinem strengen Opa wohnen. Die beiden streiten ständig, und jetzt hat Schoki auch noch Hausarrest bekommen! Schlimmer geht's nicht. Oder doch? Denn plötzlich tauchen seltsame Löcher auf dem Schulgeländer auf. Niemand weiß, woher sie kommen – bis Schoki ein verborgenes Geheimnislüftet und die Wahrheit ans Licht kommt. Willkommen in der Schule der magischen Tiere! Kinder erleben fantasievolle Abenteuer, lösen knifflige Alltagsprobleme – und bekommen dabei Hilfe von ganz besonderen Freunden: ihren sprechenden, magischen Tieren. Gemeinsam wachsen sie über sich hinaus, lernen, mutig und füreinander da zu sein. Die beliebte Kinderbuchserie erscheint jetzt in liebevoll illustrierten Neuausgaben. Jeder Band bietet Steckbriefe zu allen Kindern und Tieren sowie ein persönliches Nachwort der Autorin. Ein echtes Highlight für alle! Neu illustrierte Ausgabe: Die Bestseller-Serie in einem neuen, frischen Look mit spannendem Zusatzmaterial. Perfekter Mix aus Schulalltag und Magie: In der Buchreihe helfen magische Tiere den Schulkindern dabei, Herausforderungen zu meistern und die eigenen Ängste und Schwächen zu überwinden. Vermittlung wichtiger Botschaften: Die Geschichten thematisieren Freundschaft, Mut und das Lösen von Konflikten – Werte, durch die Kinder in ihrem Alltag gestärkt werden. Für Jungs und Mädchen ab 8 Jahren: Spannend, einfühlsam und absolut magisch erzählt, mit vielen Bildern und kurzen Kapiteln. Magischer denn je – die Erfolgsreihe mit komplett neuen Illustrationen, Steckbriefen zu allen Figuren und persönlichem Nachwort von Margit Auer!",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783646941180"
           }
         ],
-        "publisher": "",
+        "publisher": "Carlsen",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 187,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -44767,19 +44767,19 @@
         "authors": [
           "Auer, Margit"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2013-04-25",
+        "description": "***Aktuell im Kino: Die Schule der magischen Tiere 2*** Wer in der Klasse wird heute ein magisches, sprechendes Tier erhalten? *** BAND 2: Niemand darf von den sprechenden Tieren und dem Geheimnis der magischen Zoohandlung wissen. Trotzdem verplappern sich Ida und ihr Fuchs Rabbat. Was, wenn die Lehrerin Miss Cornfield davon erfährt? Schoki wünscht sich nichts mehr als sein eigenes magisches Tier. Alles andere ist ihm egal: das Schultheaterstück, der Zickenalarm in der Klasse und erst recht diese merkwürdigen Löcher im Schulgarten ... *** DIE SCHULE DER MAGISCHEN TIERE: Diese Schule birgt ein Geheimnis: Wer Glück hat, findet hier den besten Freund, den es auf der Welt gibt. Ein magisches Tier. Ein Tier, das sprechen kann. Wenn es zu dir gehört ... *** Viele Bilder, viele kurze Kapitel, viel Lesespaß! Der zweite Band der beliebten Bestseller-Reihe!",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783646924985"
           }
         ],
-        "publisher": "",
+        "publisher": "CARLSEN Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 225,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -44857,17 +44857,17 @@
         "authors": [
           "Donnelly, Elfie"
         ],
-        "publishedDate": "",
+        "publishedDate": "2002-01",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3505117137"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 118,
         "categories": [
           ""
         ],
@@ -44887,17 +44887,17 @@
         "authors": [
           "Donnelly, Elfie"
         ],
-        "publishedDate": "",
+        "publishedDate": "2002-01",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3505117137"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 118,
         "categories": [
           ""
         ],
@@ -44917,17 +44917,17 @@
         "authors": [
           "Donnelly, Elfie"
         ],
-        "publishedDate": "",
+        "publishedDate": "2002-01",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3505117137"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 118,
         "categories": [
           ""
         ],
@@ -45037,8 +45037,8 @@
         "authors": [
           "Donnelly, Elfie"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2008",
+        "description": "Bibi ist total aus dem Häuschen! Sie darf mit zum großen Hexentreffen! Walpurgia hat alle Hexen zur Walpurgisnacht auf den Hexenberg eingeladen. Bibi kann vor Aufregung nicht mehr schlafen. Endlich ist es soweit: Die Blocksbergs steigen auf ihre fliegenden Besen, und los geht's! Was wird Bibi wohl alles erleben?",
         "industryIdentifiers": [
           {
             "type": "ISBN",
@@ -45277,19 +45277,19 @@
         "authors": [
           "Kinney, Jeff"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2015-11-03",
+        "description": "\"Back to the roots\" heißt es in Gregs 10. Tagebuch: Greg ist entsetzt, als seine Stadt von einem Tag auf den anderen beschließt, den Strom abzuschalten. Eine Welt ohne Fernsehen und Computerspiele? Stattdessen batteriebetriebene Ghettoblaster, Kassetten mit Bandsalat und ein altmodischer Limonadenstand? So ein Mist!, findet Greg und hat schon bei dem Gedanken daran die Nase voll. Dabei ist das erst der Anfang seiner Probleme ... Ein neues Abenteuer um den berühmtesten Highschool-Schüler der Welt.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783732513703"
           }
         ],
-        "publisher": "",
+        "publisher": "BASTEI LÜBBE",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 228,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -45337,7 +45337,7 @@
         "authors": [
           "Arthur, Robert"
         ],
-        "publishedDate": "",
+        "publishedDate": "1976",
         "description": "",
         "industryIdentifiers": [
           {
@@ -45367,19 +45367,19 @@
         "authors": [
           "Arthur, Robert"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2023-11-26",
+        "description": "Die Anthologie 'Die besten Detektive kommen zur Sache: 200+ Krimis in einem Band' vereint eine beeindruckende Vielfalt literarischer Stile und Themen, die das Detektivgenre im Laufe der Jahrhunderte geprägt haben. Diese umfassende Sammlung bietet dem Leser eine Reise durch die Anfänge der Kriminalliteratur bis hin zu ihren modernen Errungenschaften. Von den düsteren Mysterien eines Edgar Allan Poe und den kniffligen Rätseln eines Arthur Conan Doyle bis zu den feinsinnigen Erzählungen eines G. K. Chesterton und den spannungsgeladenen Geschichten eines Edgar Wallace – die Sammlung zeigt die große Bandbreite und Vielschichtigkeit des Genres, mit einem besonderen Augenmerk auf stilistische Eigenarten und erzählerische Innovationen. Unter den Autoren dieser Anthologie finden sich bedeutende Stimmen aus unterschiedlichen Epochen und kulturellen Hintergründen, deren kollektive Beiträge die Entwicklung des Detektivgenres entscheidend beeinflusst haben. Hugo Bettauers sozialkritische Elemente, Eufemia von Adlersfeld-Ballestrems romantisch-melodramatische Ansätze und Frank Hellers Abenteuergeschichten bereichern diese Sammlung um mannigfaltige Facetten. Gemeinsam repräsentieren sie die historische und literarische Diversität, die das Genre bis heute lebendig und faszinierend hält, und spiegeln die komplexen gesellschaftlichen Dynamiken ihrer jeweiligen Zeit wider. Dieses Buch ist ein Muss für jeden Liebhaber der Kriminalliteratur und bietet eine einzigartige Gelegenheit, eine Vielzahl von Perspektiven und Erzählstilen in einem einzigen Band zu erleben. 'Die besten Detektive kommen zur Sache' lädt den Leser ein, in die Welt der Spannung und des Geheimnisses einzutauchen, und fördert durch die differenzierte Sammlung der Werke einen bereichernden literarischen Dialog, der nicht nur unterhaltsam, sondern auch lehrreich ist. Lassen Sie sich von der Expertise dieser herausragenden Autoren fesseln und entdecken Sie die Vielfalt und Tiefe des Detektivgenres in all seinen Facetten.",
         "industryIdentifiers": [
           {
             "type": "ISBN",
             "identifier": ""
           }
         ],
-        "publisher": "",
+        "publisher": "DigiCat",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 14231,
         "categories": [
-          ""
+          "Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -45577,7 +45577,7 @@
         "authors": [
           "Wolf, Stefan"
         ],
-        "publishedDate": "",
+        "publishedDate": "2019",
         "description": "",
         "industryIdentifiers": [
           {
@@ -45607,7 +45607,7 @@
         "authors": [
           "Chapman, Linda"
         ],
-        "publishedDate": "",
+        "publishedDate": "2004",
         "description": "",
         "industryIdentifiers": [
           {
@@ -45617,7 +45617,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -45637,19 +45637,19 @@
         "authors": [
           "Chapman, Linda"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2022-09-19",
+        "description": "Viele bunte Bilder – einfach zu lesen – immer magisch! Zum Vorlesen und Lesen üben ab 7 Jahren. Laura hat ein wunderbares Geheimnis: Ihr Pony Sternenschweif ist in Wirklichkeit ein Einhorn! Zusammen erleben die beiden Freunde viele magische Abenteuer. Als Laura und Sternenschweif zufällig das kleine Pony Mondlicht kennenlernen, gibt es für Laura keinen Zweifel: Auch Mondlicht ist ein Einhorn! Doch wie können seine bislang verborgenen Zauberkräfte geweckt werden? Und wie können sie es schaffen, dass ihr neuer Freund Michael Mondlicht behalten darf. Da hat Laura eine wunderbare Idee ...",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783440505397"
           }
         ],
-        "publisher": "",
+        "publisher": "Kosmos",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 113,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -45667,17 +45667,17 @@
         "authors": [
           "Chapman, Linda"
         ],
-        "publishedDate": "",
+        "publishedDate": "2009",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3551357307"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 127,
         "categories": [
           ""
         ],
@@ -45697,17 +45697,17 @@
         "authors": [
           "Chapman, Linda"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2012",
+        "description": "Laura ist ganz aufgeregt. Auf dem Nachbarhof wurde ein Fohlen geboren! Sie kann es kaum erwarten, den Nachwuchs zu bewundern. Als sie das süsse Fohlen dann zum ersten Mal sieht, weiss sie sofort, dass sich hinter seinen grossen schwarzen Augen etwas ganz Besonderes verbirgt. Vielleicht ist es wie ihr Pony Sternenschweif ein Einhorn voller Zauberkräfte ...? Eine spannende und magische Geschichte mit viel Platz zum Träumen!",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3440137678"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -45787,19 +45787,19 @@
         "authors": [
           "Chapman, Linda"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2013-07-05",
+        "description": "Laura bekommt Besuch von ihrer ehrgeizigen Freundin Leona, die nicht einmal in den Ferien ihrem Pferd Paradiso eine Pause gönnt. Plötzlich läuft Paradiso weg! Laura und Sternenschweif müssen ihn rasch finden, denn im Wald treiben Fallenleger ihr böses Werk ... Eine spannende und magische Geschichte mit viel Platz zum Träumen!",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783440140895"
           }
         ],
-        "publisher": "",
+        "publisher": "Kosmos",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 80,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -45817,17 +45817,17 @@
         "authors": [
           "Schneider, Liane"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2007",
+        "description": "So langsam hat Conni genug vom Winter und freut sich auf den Frühling und natürlich auf Ostern. Als dann tatsächlich ein Hase durch den Garten hoppelt, wird es richtig spannend - die Vorbereitungen für Ostern können beginnen. Gemeinsam mit ihrem kleinen Bruder sammelt Conni Zweige für den Osterstrauss, bemalt Eier und pflanzt ein Kressegärtchen. Am Ostersamstag bringt sie mit Papa und ihren Freunden Holz zum See. Dort soll am Abend ein Osterfeuer angezündet werden und damit die Zeit bis dahin nicht zu lang wird, darf Connie noch beim Eierfärben helfen. Das Aufregendste an diesem Tag ist aber das Erlebnis mit dem kleinen Hasen, der sich im Holzstoss versteckt hatte und den Connie gerade noch rechtzeitig entdeckt. Dann ist endlich Ostersonntag und die Suche nach den Osternestern kann beginnen. Wieder ein Band mit der Kindergarten-Conni (vgl. zuletzt \"Conni hat Geburtstag\", BA 5/05), der die Erfahrungswelt von Kindern ab ca. 4 Jahren widerspiegelt und nebenbei viele Tipps für Osterbasteleien bietet, illustriert mit grossen und kleineren Zeichnungen in Buntstiftfarben. Für alle",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3551515883"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -45847,19 +45847,19 @@
         "authors": [
           "Schneider, Liane"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2014-06-05",
+        "description": "Eigentlich reitet Conni ja immer auf Flecki. Doch seit Anna mit in den Reitstall kommt, müssen sich die beiden Mädchen das Pony teilen. Das findet Conni gar nicht gut. Wer soll denn nun ihr Lieblingspony beim großen Stallfest reiten? Zum Glück gibt es noch das niedliche Pony Rapunzel, in das sich Anna sofort verliebt. Und beim Reitfest können Conni und Anna zeigen, was sie im Reitunterricht gelernt haben. Die LESEMAUS als E-Book - ideal zum Ansehen, Vorlesen und Lernen für Kinder ab 3 Jahren. Die digitale Ausgabe von »Conni und ihr Lieblingspony« ist ausschließlich als Fixed Format verfügbar und eignet sich deshalb nur für Tablets und Smartphone-Apps.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783646927092"
           }
         ],
-        "publisher": "",
+        "publisher": "Carlsen",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -45997,12 +45997,12 @@
         "authors": [
           "Schneider, Liane"
         ],
-        "publishedDate": "",
+        "publishedDate": "2021",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3551043914"
           }
         ],
         "publisher": "",
@@ -46057,19 +46057,19 @@
         "authors": [
           "Schneider, Liane"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2023-04-27",
+        "description": "Endlich ist der Sommer da, die schönste Zeit des Jahres. Es duftet nach Sonnenmilch und süßen Kirschen und Conni ist glücklich. Denn nun kann sie barfuß gehen, planschen, mit Papa und Mama Tretboot fahren, Ausflüge machen, Johannisbeeren naschen, Eis schlecken und die Zeit draußen genießen. Wie schön! Ein Bilderbuch, das erzählt, wie abenteuerlich, glücklich und wunderbar der Sommer ist - und zwar ganz ohne weite Reisen, sondern direkt vor unserer Haustür. Die digitale Ausgabe ist ausschließlich als Fixed Format verfügbar und eignet sich deshalb nur für Tablets und Smartphone-Apps.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783646934717"
           }
         ],
-        "publisher": "",
+        "publisher": "Carlsen",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 36,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -46117,19 +46117,19 @@
         "authors": [
           "Schneider, Liane"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2022-06-29",
+        "description": "Conni darf mit Oma, Opa und ihrem Cousin Michael verreisen. Mit dem Camper - wie aufregend! Conni freut sich wirklich sehr, aber zugleich ist ihr etwas mulmig zumute.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783551519498"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 33,
         "categories": [
-          ""
+          "Juvenile Nonfiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -46147,19 +46147,19 @@
         "authors": [
           "Schneider, Liane"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2014-08-22",
+        "description": "\"Endlich bekommt auch Conni Taschengeld. Jedes Geldstück wirft sie in ihr dickes Sparschwein. Conni spart für das kleine Spielzeugpony mit dem Geheimversteck. Conni zählt immer wieder mit Mama ihr gespartes Geld, lässt sich von Opa ausländische Münzen zeigen und eröffnet sogar ein eigenes Konto.\"--Page 4 of cover.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783551089670"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 25,
         "categories": [
-          ""
+          "Juvenile Nonfiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -46207,19 +46207,19 @@
         "authors": [
           "Schneider, Liane"
         ],
-        "publishedDate": "",
+        "publishedDate": "2021-04-29",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783551080851"
           }
         ],
-        "publisher": "",
+        "publisher": "Carlsen",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 49,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -46237,19 +46237,19 @@
         "authors": [
           "Schneider, Liane"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2016-05-05",
+        "description": "Conni ist ganz aufgeregt: Sie fährt mit Mama zum Einkaufen in die Stadt. Und plötzlich passiert es, mitten im großen Kaufhaus: Conni kann Mama nicht mehr finden! Conni sucht in der Spielzeugabteilung und bei den Kindersachen. Ob sie nun für immer allein im Kaufhaus bleiben muss? Doch plötzlich gibt es eine Lautsprecherdurchsage ... Die digitale Ausgabe von »Conni geht verloren« ist ausschließlich als Fixed Format verfügbar und eignet sich deshalb nur für Tablets und Smartphone-Apps.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783646908312"
           }
         ],
-        "publisher": "",
+        "publisher": "Carlsen",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 27,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "CD",
         "shelfNumber": "D",
@@ -46267,19 +46267,19 @@
         "authors": [
           "Kinney, Jeff"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2024-11-19",
+        "description": "Sommer-Urlaub mit der ganzen Familie: Bestseller-Autor Jeff Kinney sorgt im 19. Band der Comic-Roman-Reihe wieder für seitenweise Lesespaß! Es sind Sommerferien! Aber anstatt mit seinem besten Freund Rupert abzuhängen, heißt es für Greg dieses Jahr: Familienurlaub auf der Insel Knitterfels. Die gesamte Familie auf einem Haufen, in einem winzigen Strandhaus und bei brütender Hitze? Wenn das nicht die perfekten Zutaten für eine riesengroße Katastrophe sind! Unter der Oberfläche brodelt es bereits: Neben Omas streng gehütetem Fleischbällchen-Rezept gibt es noch mehr Familiengeheimnisse, von denen Greg bisher nichts ahnte. Wird es ihm gelingen, sie bis zum Ende des Urlaubs aufzudecken? Oder wird er die Stimmung im Strandhaus damit nur zum Überkochen bringen? Angriff auf die Lachmuskeln garantiert: großer Lesespaß mit Greg! Mit zahlreichen coolen Cartoons von Jeff Kinney Über 290 Millionen verkaufte Bücher weltweit",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783751764483"
           }
         ],
-        "publisher": "",
+        "publisher": "BASTEI LÜBBE",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 228,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "C",
@@ -46327,19 +46327,19 @@
         "authors": [
           "Myst, Magnus"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2018-12-14",
+        "description": "Böse sein für Anfänger Das kleine Böse Buch hat einen großen Traum: es will ein richtiges Böses Buch werden, ganz wie die Großen. Nur braucht es dafür die Hilfe des Lesers - als Versuchskaninchen -, um damit auf den richtigen ... äh bösen Weg zu kommen! Und dann ist da auch noch Finster, der das Geheimnis der Bösartigkeit aufdecken und stehlen will. Mit kniffligen Rätseln und schaurig-lustigen Geschichten, die das kleine Böse Buch für den Leser parat hat, bleibt selbst der größte Lesemuffel am Ball. Nur mit seiner Hilfe können die durcheinandergeratenen Seiten des kleinen Bösen Buches wieder in die richtige Reihenfolge gebracht und das Geheimnis der Bösartigkeit gelüftet werden ...",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783764192303"
           }
         ],
-        "publisher": "",
+        "publisher": "Ueberreuter Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 175,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "A",
@@ -46357,19 +46357,19 @@
         "authors": [
           "Myst, Magnus"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2019-12-16",
+        "description": "Rette sich, wer kann - es ist zurück! ... und es hat das schrecklichste Geheimnis aller Zeiten im Gepäck! Doch bevor der Leser es erfährt, muss er einige Proben bestehen, um zu beweisen, dass er kein Spion ist. Denn eins ist klar: Man kann niemandem mehr trauen. Schon gar nicht der nervigen Liebmarie, die das bravste Mädchen der Welt ist. Nicht nur, dass sie den Erwachsenen immer alles glaubt, sie sabotiert die Enthüllungsversuche des kleinen Bösen Buches, indem sie alle schrecklichen Wahrheiten mit rosa Herzen und Einhörnern bekritzelt. Auf jeden Fall muss der Leser dem kleinen Bösen Buch helfen, Liebmarie abzuhängen, damit endlich Licht ins Dunkel gebracht und das größte Geheimnis der Welt gelüftet werden kann! Der interaktive Lesespaß: Bringt jeden Lesemuffel zum Lesen!",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783764192310"
           }
         ],
-        "publisher": "",
+        "publisher": "Ueberreuter Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 152,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "A",
@@ -46447,19 +46447,19 @@
         "authors": [
           "Halsnes, Line"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2023-03-24",
+        "description": "Hier werden Lieblings-Baumaschinen unter die Lupe genommen! Was kann man mit Traktor, Bagger, Planierraupe, Radlader, Muldenkipper, Mähdrescher und Forstmaschine alles machen? Wo werden diese Fahrzeuge eingesetzt? Und das allerbeste: Wie heißen die einzelnen Bestandteile? Hierzu wird jede Baumaschine in ihre Einzelteile \"zerlegt\", sodass jede Schraube, jeder Kolben und jeder Filter zu sehen und beschriftet ist. Dazu gibt es noch jede Menge weiterführende Informationen, zum Beispiel dass man mit dem Inhalt des Kraftstofftanks einer Planierraupe drei Badewannen füllen könnte. Ein Must-have für alle Baumaschinen-Fans.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783551254566"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 57,
         "categories": [
-          ""
+          "Juvenile Nonfiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "W",
@@ -46507,17 +46507,17 @@
         "authors": [
           "Macfarlane, Tamara"
         ],
-        "publishedDate": "",
+        "publishedDate": "2022-08-30",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3831044651"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 80,
         "categories": [
           ""
         ],
@@ -46537,17 +46537,17 @@
         "authors": [
           "Kucharska, Nikola"
         ],
-        "publishedDate": "",
+        "publishedDate": "2022-02-24",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3522459822"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 32,
         "categories": [
           ""
         ],
@@ -46657,17 +46657,17 @@
         "authors": [
           "Matysiak, Mascha"
         ],
-        "publishedDate": "",
+        "publishedDate": "2021-02-26",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3747800335"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 192,
         "categories": [
           ""
         ],
@@ -46837,17 +46837,17 @@
         "authors": [
           "Weber, Judith"
         ],
-        "publishedDate": "",
+        "publishedDate": "2025",
         "description": "",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_10",
+            "identifier": "3788681764"
           }
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 0,
         "categories": [
           ""
         ],
@@ -46897,19 +46897,19 @@
         "authors": [
           "Myst, Magnus"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2020-09-18",
+        "description": "Die Erfolgsreihe, die endlich auch Jungs zum Lesen bringt! Das kleine Böse Buch ist zurück! Und dieses Mal treibt es seine Scherze mit der Zeit. Denn es hat den ultra-super-geheimen Zeitreise-Zauberspruch stibitzt und will diesen nun unbedingt mit dem Leser ausprobieren! Aber natürlich muss der Leser erst einmal beweisen, dass er genügend Mumm hat, um sich den Gefahren und Herausforderungen der Zukunft, Gegenwart und Vergangenheit zu stellen. Noch dazu müssen sie unbedingt einen Weg finden, diesen superbraven Langweiler Perfecto aus der Zukunft auf den Geschmack des Bösen zu bringen! Aber das ist alles gar nicht so leicht, wenn einem schon die Zeitpolizei auf den Fersen ist und der Zeitwolf am kleinen Bösen Buch knabbert ... - Einmaliges Konzept: Das Buch macht den Leser zum Komplizen - Leseförderung, die wirkt: weckt den Ehrgeiz sogar von Lesemuffeln - Superwitzig erzählt und mit lustigen Rätseln von Spiegel-Bestseller-Autor Magnus Myst",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783764192600"
           }
         ],
-        "publisher": "",
+        "publisher": "Ueberreuter Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 173,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "A",
@@ -47017,7 +47017,7 @@
         "authors": [
           "Flessner, Bern"
         ],
-        "publishedDate": "",
+        "publishedDate": "1974",
         "description": "",
         "industryIdentifiers": [
           {
@@ -47027,7 +47027,7 @@
         ],
         "publisher": "",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 224,
         "categories": [
           ""
         ],
@@ -47107,19 +47107,19 @@
         "authors": [
           "Sommer-Bodenburg, Angela"
         ],
-        "publishedDate": "",
-        "description": "",
+        "publishedDate": "2024-06-01",
+        "description": "Anton liest für sein Leben gern Gruselgeschichten –– vor allem über Vampire. Von einem Vampir wie Rüdiger aber hat Anton noch nie gehört. Ein richtig netter Vampir ist das. Wenn bloß seine Eltern nicht so neugierig wären. Wie soll Anton ihnen erklären, warum sein neuer Freund nie den schäbigen schwarzen Umhang ablegt, immerzu eine Hand vor den Mund hält und dazu noch so merkwürdig riecht? Die berühmte Serie von Angela Sommer-Bodenburg mit Zeichnungen von Amelie Glienke.",
         "industryIdentifiers": [
           {
-            "type": "ISBN",
-            "identifier": ""
+            "type": "ISBN_13",
+            "identifier": "9783733606978"
           }
         ],
-        "publisher": "",
+        "publisher": "S. Fischer Verlag",
         "publishingLocation": "",
-        "pageCount": "",
+        "pageCount": 187,
         "categories": [
-          ""
+          "Juvenile Fiction"
         ],
         "shelf": "Buc",
         "shelfNumber": "F",
